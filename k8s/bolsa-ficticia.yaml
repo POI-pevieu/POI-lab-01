@@ -1,26 +1,27 @@
 apiVersion: v1
-kind: PersistentVolumeClaim
+kind: Service
 metadata:
-  name: bolsa-ficticia-data
+  name: bolsa-ficticia-headless
   labels:
     app: bolsa-ficticia
 spec:
-  accessModes:
-    - ReadWriteOnce
-  resources:
-    requests:
-      storage: 1Gi
+  clusterIP: None
+  selector:
+    app: bolsa-ficticia
+  ports:
+    - name: http
+      port: 8324
+      targetPort: http
 ---
 apiVersion: apps/v1
-kind: Deployment
+kind: StatefulSet
 metadata:
   name: bolsa-ficticia
   labels:
     app: bolsa-ficticia
 spec:
+  serviceName: bolsa-ficticia-headless
   replicas: 1
-  strategy:
-    type: Recreate
   selector:
     matchLabels:
       app: bolsa-ficticia
@@ -34,8 +35,8 @@ spec:
         fsGroup: 10001
       containers:
         - name: bolsa-ficticia
-          image: bolsa-ficticia:v1
-          imagePullPolicy: Never
+          image: victorcsa2/bolsa-ficticia:latest
+          imagePullPolicy: IfNotPresent
           ports:
             - name: http
               containerPort: 8324
@@ -69,10 +70,15 @@ spec:
             periodSeconds: 20
             timeoutSeconds: 5
             failureThreshold: 6
-      volumes:
-        - name: data
-          persistentVolumeClaim:
-            claimName: bolsa-ficticia-data
+  volumeClaimTemplates:
+    - metadata:
+        name: data
+      spec:
+        accessModes:
+          - ReadWriteOnce
+        resources:
+          requests:
+            storage: 1Gi
 ---
 apiVersion: v1
 kind: Service

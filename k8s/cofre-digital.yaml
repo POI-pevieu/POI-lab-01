@@ -17,8 +17,8 @@ spec:
       terminationGracePeriodSeconds: 35
       containers:
         - name: cofre-digital
-          image: cofre-digital:v1
-          imagePullPolicy: Never
+          image: victorcsa2/cofre-digital:latest
+          imagePullPolicy: IfNotPresent
           ports:
             - name: http
               containerPort: 8124
