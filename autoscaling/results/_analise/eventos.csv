@@ -1,0 +1,273 @@
+app,experimento,t_min,tipo_objeto,objeto,motivo,vezes,mensagem
+cofre-digital,hpa-1,2.85,HorizontalPodAutoscaler,cofre-digital-hpa-1-padrao,SuccessfulRescale,1,New size: 3; reason: cpu resource utilization (percentage of request) above target
+cofre-digital,hpa-1,2.85,Pod,cofre-digital-d678768f6-rtkwv,Scheduled,1,Successfully assigned default/cofre-digital-d678768f6-rtkwv to minikube
+cofre-digital,hpa-1,2.85,Deployment,cofre-digital,ScalingReplicaSet,1,Scaled up replica set cofre-digital-d678768f6 from 2 to 3
+cofre-digital,hpa-1,2.85,ReplicaSet,cofre-digital-d678768f6,SuccessfulCreate,1,Created pod: cofre-digital-d678768f6-rtkwv
+cofre-digital,hpa-1,2.87,Pod,cofre-digital-d678768f6-rtkwv,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,hpa-1,2.87,Pod,cofre-digital-d678768f6-rtkwv,Created,1,Container created
+cofre-digital,hpa-1,2.87,Pod,cofre-digital-d678768f6-rtkwv,Started,1,Container started
+cofre-digital,hpa-1,5.87,HorizontalPodAutoscaler,cofre-digital-hpa-1-padrao,SuccessfulRescale,1,New size: 4; reason: cpu resource utilization (percentage of request) above target
+cofre-digital,hpa-1,5.87,Pod,cofre-digital-d678768f6-sxqfr,Scheduled,1,Successfully assigned default/cofre-digital-d678768f6-sxqfr to minikube
+cofre-digital,hpa-1,5.87,Pod,cofre-digital-d678768f6-sxqfr,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,hpa-1,5.87,Pod,cofre-digital-d678768f6-sxqfr,Created,1,Container created
+cofre-digital,hpa-1,5.87,ReplicaSet,cofre-digital-d678768f6,SuccessfulCreate,1,Created pod: cofre-digital-d678768f6-sxqfr
+cofre-digital,hpa-1,5.89,Pod,cofre-digital-d678768f6-sxqfr,Started,1,Container started
+cofre-digital,hpa-1,6.12,Deployment,cofre-digital,ScalingReplicaSet,24,(combined from similar events): Scaled up replica set cofre-digital-d678768f6 from 4 to 5
+cofre-digital,hpa-1,6.12,HorizontalPodAutoscaler,cofre-digital-hpa-1-padrao,SuccessfulRescale,1,New size: 5; reason: cpu resource utilization (percentage of request) above target
+cofre-digital,hpa-1,6.12,ReplicaSet,cofre-digital-d678768f6,SuccessfulCreate,1,Created pod: cofre-digital-d678768f6-5hh59
+cofre-digital,hpa-1,6.12,Pod,cofre-digital-d678768f6-5hh59,Scheduled,1,Successfully assigned default/cofre-digital-d678768f6-5hh59 to minikube
+cofre-digital,hpa-1,6.12,Pod,cofre-digital-d678768f6-5hh59,Created,1,Container created
+cofre-digital,hpa-1,6.12,Pod,cofre-digital-d678768f6-5hh59,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,hpa-1,6.14,Pod,cofre-digital-d678768f6-5hh59,Started,1,Container started
+cofre-digital,hpa-1,17.15,Pod,cofre-digital-d678768f6-rtkwv,Killing,1,Stopping container cofre-digital
+cofre-digital,hpa-1,17.15,ReplicaSet,cofre-digital-d678768f6,SuccessfulDelete,1,Deleted pod: cofre-digital-d678768f6-sxqfr
+cofre-digital,hpa-1,17.15,ReplicaSet,cofre-digital-d678768f6,SuccessfulDelete,1,Deleted pod: cofre-digital-d678768f6-rtkwv
+cofre-digital,hpa-1,17.15,ReplicaSet,cofre-digital-d678768f6,SuccessfulDelete,1,Deleted pod: cofre-digital-d678768f6-5hh59
+cofre-digital,hpa-1,17.15,Pod,cofre-digital-d678768f6-5hh59,Killing,1,Stopping container cofre-digital
+cofre-digital,hpa-1,17.15,HorizontalPodAutoscaler,cofre-digital-hpa-1-padrao,SuccessfulRescale,1,New size: 2; reason: All metrics below target
+cofre-digital,hpa-1,17.15,Pod,cofre-digital-d678768f6-sxqfr,Killing,1,Stopping container cofre-digital
+cofre-digital,hpa-1,17.15,Deployment,cofre-digital,ScalingReplicaSet,1,Scaled down replica set cofre-digital-d678768f6 from 5 to 2
+cofre-digital,hpa-2,0.59,HorizontalPodAutoscaler,cofre-digital-hpa-2-agressiva,SuccessfulRescale,1,New size: 2; reason: cpu resource utilization (percentage of request) above target
+cofre-digital,hpa-2,0.59,ReplicaSet,cofre-digital-ddcfcc569,SuccessfulCreate,1,Created pod: cofre-digital-ddcfcc569-s8thp
+cofre-digital,hpa-2,0.59,Pod,cofre-digital-ddcfcc569-s8thp,Scheduled,1,Successfully assigned default/cofre-digital-ddcfcc569-s8thp to minikube
+cofre-digital,hpa-2,0.6,Pod,cofre-digital-ddcfcc569-s8thp,Created,1,Container created
+cofre-digital,hpa-2,0.6,Pod,cofre-digital-ddcfcc569-s8thp,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,hpa-2,0.6,Pod,cofre-digital-ddcfcc569-s8thp,Started,1,Container started
+cofre-digital,hpa-2,0.84,Deployment,cofre-digital,ScalingReplicaSet,26,(combined from similar events): Scaled up replica set cofre-digital-ddcfcc569 from 2 to 3
+cofre-digital,hpa-2,0.84,HorizontalPodAutoscaler,cofre-digital-hpa-2-agressiva,SuccessfulRescale,1,New size: 3; reason: cpu resource utilization (percentage of request) above target
+cofre-digital,hpa-2,0.84,Pod,cofre-digital-ddcfcc569-5bfkn,Scheduled,1,Successfully assigned default/cofre-digital-ddcfcc569-5bfkn to minikube
+cofre-digital,hpa-2,0.84,ReplicaSet,cofre-digital-ddcfcc569,SuccessfulCreate,1,Created pod: cofre-digital-ddcfcc569-5bfkn
+cofre-digital,hpa-2,0.85,Pod,cofre-digital-ddcfcc569-5bfkn,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,hpa-2,0.85,Pod,cofre-digital-ddcfcc569-5bfkn,Created,1,Container created
+cofre-digital,hpa-2,0.85,Pod,cofre-digital-ddcfcc569-5bfkn,Started,1,Container started
+cofre-digital,hpa-2,2.84,HorizontalPodAutoscaler,cofre-digital-hpa-2-agressiva,SuccessfulRescale,1,New size: 5; reason: cpu resource utilization (percentage of request) above target
+cofre-digital,hpa-2,2.84,ReplicaSet,cofre-digital-ddcfcc569,SuccessfulCreate,1,Created pod: cofre-digital-ddcfcc569-2mgjc
+cofre-digital,hpa-2,2.84,ReplicaSet,cofre-digital-ddcfcc569,SuccessfulCreate,1,Created pod: cofre-digital-ddcfcc569-7lpq5
+cofre-digital,hpa-2,2.84,Pod,cofre-digital-ddcfcc569-2mgjc,Scheduled,1,Successfully assigned default/cofre-digital-ddcfcc569-2mgjc to minikube
+cofre-digital,hpa-2,2.84,Pod,cofre-digital-ddcfcc569-7lpq5,Scheduled,1,Successfully assigned default/cofre-digital-ddcfcc569-7lpq5 to minikube
+cofre-digital,hpa-2,2.85,Pod,cofre-digital-ddcfcc569-7lpq5,Started,1,Container started
+cofre-digital,hpa-2,2.85,Pod,cofre-digital-ddcfcc569-7lpq5,Created,1,Container created
+cofre-digital,hpa-2,2.85,Pod,cofre-digital-ddcfcc569-7lpq5,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,hpa-2,2.85,Pod,cofre-digital-ddcfcc569-2mgjc,Started,1,Container started
+cofre-digital,hpa-2,2.85,Pod,cofre-digital-ddcfcc569-2mgjc,Created,1,Container created
+cofre-digital,hpa-2,2.85,Pod,cofre-digital-ddcfcc569-2mgjc,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,hpa-2,13.37,ReplicaSet,cofre-digital-ddcfcc569,SuccessfulDelete,1,Deleted pod: cofre-digital-ddcfcc569-5bfkn
+cofre-digital,hpa-2,13.37,Pod,cofre-digital-ddcfcc569-5bfkn,Killing,1,Stopping container cofre-digital
+cofre-digital,hpa-2,13.37,HorizontalPodAutoscaler,cofre-digital-hpa-2-agressiva,SuccessfulRescale,1,New size: 4; reason: All metrics below target
+cofre-digital,hpa-2,13.37,Deployment,cofre-digital,ScalingReplicaSet,1,Scaled down replica set cofre-digital-ddcfcc569 from 5 to 4
+cofre-digital,hpa-2,13.87,Pod,cofre-digital-ddcfcc569-s8thp,Killing,1,Stopping container cofre-digital
+cofre-digital,hpa-2,13.87,ReplicaSet,cofre-digital-ddcfcc569,SuccessfulDelete,1,Deleted pod: cofre-digital-ddcfcc569-s8thp
+cofre-digital,hpa-2,13.87,HorizontalPodAutoscaler,cofre-digital-hpa-2-agressiva,SuccessfulRescale,1,New size: 3; reason: All metrics below target
+cofre-digital,hpa-2,13.87,Deployment,cofre-digital,ScalingReplicaSet,1,Scaled down replica set cofre-digital-ddcfcc569 from 4 to 3
+cofre-digital,vpa-1,3.29,Pod,cofre-digital-86499946b5-shww7,EvictedByVPA,1,Pod was evicted by VPA Updater to apply resource recommendation.
+cofre-digital,vpa-1,3.29,Pod,cofre-digital-86499946b5-shww7,Killing,1,Stopping container cofre-digital
+cofre-digital,vpa-1,3.29,ReplicaSet,cofre-digital-86499946b5,SuccessfulCreate,1,Created pod: cofre-digital-86499946b5-cvhrq
+cofre-digital,vpa-1,3.29,VerticalPodAutoscaler,cofre-digital-vpa-1-recreate,EvictedPod,1,VPA Updater evicted Pod cofre-digital-86499946b5-shww7 to apply resource recommendation.
+cofre-digital,vpa-1,3.29,Pod,cofre-digital-86499946b5-cvhrq,Scheduled,1,Successfully assigned default/cofre-digital-86499946b5-cvhrq to minikube
+cofre-digital,vpa-1,3.31,Pod,cofre-digital-86499946b5-cvhrq,Started,1,Container started
+cofre-digital,vpa-1,3.31,Pod,cofre-digital-86499946b5-cvhrq,Created,1,Container created
+cofre-digital,vpa-1,3.31,Pod,cofre-digital-86499946b5-cvhrq,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,vpa-1,4.29,ReplicaSet,cofre-digital-86499946b5,SuccessfulCreate,1,Created pod: cofre-digital-86499946b5-r9xht
+cofre-digital,vpa-1,4.29,VerticalPodAutoscaler,cofre-digital-vpa-1-recreate,EvictedPod,1,VPA Updater evicted Pod cofre-digital-86499946b5-9rdnv to apply resource recommendation.
+cofre-digital,vpa-1,4.29,Pod,cofre-digital-86499946b5-9rdnv,EvictedByVPA,1,Pod was evicted by VPA Updater to apply resource recommendation.
+cofre-digital,vpa-1,4.29,Pod,cofre-digital-86499946b5-9rdnv,Killing,1,Stopping container cofre-digital
+cofre-digital,vpa-1,4.29,Pod,cofre-digital-86499946b5-r9xht,Scheduled,1,Successfully assigned default/cofre-digital-86499946b5-r9xht to minikube
+cofre-digital,vpa-1,4.31,Pod,cofre-digital-86499946b5-r9xht,Created,1,Container created
+cofre-digital,vpa-1,4.31,Pod,cofre-digital-86499946b5-r9xht,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,vpa-1,4.31,Pod,cofre-digital-86499946b5-r9xht,Started,1,Container started
+cofre-digital,vpa-1,5.29,Pod,cofre-digital-86499946b5-np78v,Scheduled,1,Successfully assigned default/cofre-digital-86499946b5-np78v to minikube
+cofre-digital,vpa-1,5.29,Pod,cofre-digital-86499946b5-r9xht,EvictedByVPA,1,Pod was evicted by VPA Updater to apply resource recommendation.
+cofre-digital,vpa-1,5.29,Pod,cofre-digital-86499946b5-r9xht,Killing,1,Stopping container cofre-digital
+cofre-digital,vpa-1,5.29,VerticalPodAutoscaler,cofre-digital-vpa-1-recreate,EvictedPod,1,VPA Updater evicted Pod cofre-digital-86499946b5-r9xht to apply resource recommendation.
+cofre-digital,vpa-1,5.29,ReplicaSet,cofre-digital-86499946b5,SuccessfulCreate,1,Created pod: cofre-digital-86499946b5-np78v
+cofre-digital,vpa-1,5.31,Pod,cofre-digital-86499946b5-np78v,Created,1,Container created
+cofre-digital,vpa-1,5.31,Pod,cofre-digital-86499946b5-np78v,Started,1,Container started
+cofre-digital,vpa-1,5.31,Pod,cofre-digital-86499946b5-np78v,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,vpa-1,7.29,Pod,cofre-digital-86499946b5-np78v,Killing,1,Stopping container cofre-digital
+cofre-digital,vpa-1,7.29,Pod,cofre-digital-86499946b5-np78v,EvictedByVPA,1,Pod was evicted by VPA Updater to apply resource recommendation.
+cofre-digital,vpa-1,7.29,Pod,cofre-digital-86499946b5-nzjr8,Scheduled,1,Successfully assigned default/cofre-digital-86499946b5-nzjr8 to minikube
+cofre-digital,vpa-1,7.29,VerticalPodAutoscaler,cofre-digital-vpa-1-recreate,EvictedPod,1,VPA Updater evicted Pod cofre-digital-86499946b5-np78v to apply resource recommendation.
+cofre-digital,vpa-1,7.31,Pod,cofre-digital-86499946b5-nzjr8,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,vpa-1,7.31,Pod,cofre-digital-86499946b5-nzjr8,Created,1,Container created
+cofre-digital,vpa-1,7.31,Pod,cofre-digital-86499946b5-nzjr8,Started,1,Container started
+cofre-digital,vpa-1,8.29,VerticalPodAutoscaler,cofre-digital-vpa-1-recreate,EvictedPod,1,VPA Updater evicted Pod cofre-digital-86499946b5-cvhrq to apply resource recommendation.
+cofre-digital,vpa-1,8.29,Pod,cofre-digital-86499946b5-ckqx6,Scheduled,1,Successfully assigned default/cofre-digital-86499946b5-ckqx6 to minikube
+cofre-digital,vpa-1,8.29,Pod,cofre-digital-86499946b5-cvhrq,EvictedByVPA,1,Pod was evicted by VPA Updater to apply resource recommendation.
+cofre-digital,vpa-1,8.29,Pod,cofre-digital-86499946b5-cvhrq,Killing,1,Stopping container cofre-digital
+cofre-digital,vpa-1,8.31,Pod,cofre-digital-86499946b5-ckqx6,Started,1,Container started
+cofre-digital,vpa-1,8.31,Pod,cofre-digital-86499946b5-ckqx6,Created,1,Container created
+cofre-digital,vpa-1,8.31,Pod,cofre-digital-86499946b5-ckqx6,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,vpa-1,9.29,Pod,cofre-digital-86499946b5-qfznj,FailedScheduling,1,0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+cofre-digital,vpa-1,9.29,Pod,cofre-digital-86499946b5-nzjr8,EvictedByVPA,1,Pod was evicted by VPA Updater to apply resource recommendation.
+cofre-digital,vpa-1,9.29,Pod,cofre-digital-86499946b5-nzjr8,Killing,1,Stopping container cofre-digital
+cofre-digital,vpa-1,9.29,VerticalPodAutoscaler,cofre-digital-vpa-1-recreate,EvictedPod,1,VPA Updater evicted Pod cofre-digital-86499946b5-nzjr8 to apply resource recommendation.
+cofre-digital,vpa-1,9.32,Pod,cofre-digital-86499946b5-qfznj,Scheduled,1,Successfully assigned default/cofre-digital-86499946b5-qfznj to minikube
+cofre-digital,vpa-1,9.34,Pod,cofre-digital-86499946b5-qfznj,Created,1,Container created
+cofre-digital,vpa-1,9.34,Pod,cofre-digital-86499946b5-qfznj,Started,1,Container started
+cofre-digital,vpa-1,9.34,Pod,cofre-digital-86499946b5-qfznj,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,vpa-1,10.29,ReplicaSet,cofre-digital-86499946b5,SuccessfulCreate,4,(combined from similar events): Created pod: cofre-digital-86499946b5-6pqwb
+cofre-digital,vpa-1,10.29,Pod,cofre-digital-86499946b5-6pqwb,FailedScheduling,1,0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+cofre-digital,vpa-1,10.29,Pod,cofre-digital-86499946b5-ckqx6,EvictedByVPA,1,Pod was evicted by VPA Updater to apply resource recommendation.
+cofre-digital,vpa-1,10.29,Pod,cofre-digital-86499946b5-ckqx6,Killing,1,Stopping container cofre-digital
+cofre-digital,vpa-1,10.29,VerticalPodAutoscaler,cofre-digital-vpa-1-recreate,EvictedPod,1,VPA Updater evicted Pod cofre-digital-86499946b5-ckqx6 to apply resource recommendation.
+cofre-digital,vpa-1,10.31,Pod,cofre-digital-86499946b5-ckqx6,Unhealthy,1,"Readiness probe failed: Get ""http://10.244.0.134:8124/health"": dial tcp 10.244.0.134:8124: connect: connection refused"
+cofre-digital,vpa-1,10.32,Pod,cofre-digital-86499946b5-6pqwb,Created,1,Container created
+cofre-digital,vpa-1,10.32,Pod,cofre-digital-86499946b5-6pqwb,Pulled,1,"Container image ""victorcsa2/cofre-digital:latest"" already present on machine and can be accessed by the pod"
+cofre-digital,vpa-1,10.32,Pod,cofre-digital-86499946b5-6pqwb,Scheduled,1,Successfully assigned default/cofre-digital-86499946b5-6pqwb to minikube
+cofre-digital,vpa-1,10.34,Pod,cofre-digital-86499946b5-6pqwb,Started,1,Container started
+cofre-digital,vpa-2,3.4,Pod,cofre-digital-86499946b5-6lchb,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""1728m"",""memory"":""512Mi""},""requests"":{""cpu"":""864m"",""memory"":""256Mi""}}}],""generation"":2}"
+cofre-digital,vpa-2,3.4,Pod,cofre-digital-86499946b5-6lchb,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""1728m"",""memory"":""512Mi""},""requests"":{""cpu"":""864m"",""memory"":""256Mi""}}}],""generation"":2}"
+cofre-digital,vpa-2,4.4,Pod,cofre-digital-86499946b5-778hx,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""1728m"",""memory"":""512Mi""},""requests"":{""cpu"":""864m"",""memory"":""256Mi""}}}],""generation"":2}"
+cofre-digital,vpa-2,4.4,Pod,cofre-digital-86499946b5-778hx,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""1728m"",""memory"":""512Mi""},""requests"":{""cpu"":""864m"",""memory"":""256Mi""}}}],""generation"":2}"
+cofre-digital,vpa-2,5.4,Pod,cofre-digital-86499946b5-6lchb,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""1254m"",""memory"":""512Mi""},""requests"":{""cpu"":""627m"",""memory"":""256Mi""}}}],""generation"":3}"
+cofre-digital,vpa-2,5.4,Pod,cofre-digital-86499946b5-6lchb,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""1254m"",""memory"":""512Mi""},""requests"":{""cpu"":""627m"",""memory"":""256Mi""}}}],""generation"":3}"
+cofre-digital,vpa-2,6.4,Pod,cofre-digital-86499946b5-778hx,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""1254m"",""memory"":""512Mi""},""requests"":{""cpu"":""627m"",""memory"":""256Mi""}}}],""generation"":3}"
+cofre-digital,vpa-2,6.4,Pod,cofre-digital-86499946b5-778hx,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""1254m"",""memory"":""512Mi""},""requests"":{""cpu"":""627m"",""memory"":""256Mi""}}}],""generation"":3}"
+cofre-digital,vpa-2,7.4,Pod,cofre-digital-86499946b5-6lchb,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""1728m"",""memory"":""512Mi""},""requests"":{""cpu"":""864m"",""memory"":""256Mi""}}}],""generation"":4}"
+cofre-digital,vpa-2,7.4,Pod,cofre-digital-86499946b5-6lchb,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""1728m"",""memory"":""512Mi""},""requests"":{""cpu"":""864m"",""memory"":""256Mi""}}}],""generation"":4}"
+cofre-digital,vpa-2,8.4,Pod,cofre-digital-86499946b5-778hx,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""2202m"",""memory"":""512Mi""},""requests"":{""cpu"":""1101m"",""memory"":""256Mi""}}}],""generation"":4}"
+cofre-digital,vpa-2,8.4,Pod,cofre-digital-86499946b5-778hx,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""2202m"",""memory"":""512Mi""},""requests"":{""cpu"":""1101m"",""memory"":""256Mi""}}}],""generation"":4}"
+cofre-digital,vpa-2,9.4,Pod,cofre-digital-86499946b5-6lchb,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""2202m"",""memory"":""512Mi""},""requests"":{""cpu"":""1101m"",""memory"":""256Mi""}}}],""generation"":5}"
+cofre-digital,vpa-2,9.4,Pod,cofre-digital-86499946b5-6lchb,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""2202m"",""memory"":""512Mi""},""requests"":{""cpu"":""1101m"",""memory"":""256Mi""}}}],""generation"":5}"
+cofre-digital,vpa-2,11.4,Pod,cofre-digital-86499946b5-6lchb,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""2776m"",""memory"":""512Mi""},""requests"":{""cpu"":""1388m"",""memory"":""256Mi""}}}],""generation"":6}"
+cofre-digital,vpa-2,11.4,Pod,cofre-digital-86499946b5-6lchb,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""2776m"",""memory"":""512Mi""},""requests"":{""cpu"":""1388m"",""memory"":""256Mi""}}}],""generation"":6}"
+cofre-digital,vpa-2,11.4,Pod,cofre-digital-86499946b5-6lchb,InPlaceResizedByVPA,5,Pod was resized in place by VPA Updater.
+cofre-digital,vpa-2,12.4,Pod,cofre-digital-86499946b5-778hx,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""2800m"",""memory"":""512Mi""},""requests"":{""cpu"":""1400m"",""memory"":""256Mi""}}}],""generation"":5}"
+cofre-digital,vpa-2,12.4,Pod,cofre-digital-86499946b5-778hx,InPlaceResizedByVPA,4,Pod was resized in place by VPA Updater.
+cofre-digital,vpa-2,12.4,Pod,cofre-digital-86499946b5-778hx,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""cofre-digital"",""resources"":{""limits"":{""cpu"":""2800m"",""memory"":""512Mi""},""requests"":{""cpu"":""1400m"",""memory"":""256Mi""}}}],""generation"":5}"
+galeria-filtros,hpa-1,2.6,Pod,galeria-filtros-678b9d6779-s7tx5,Scheduled,1,Successfully assigned default/galeria-filtros-678b9d6779-s7tx5 to minikube
+galeria-filtros,hpa-1,2.6,ReplicaSet,galeria-filtros-678b9d6779,SuccessfulCreate,1,Created pod: galeria-filtros-678b9d6779-s7tx5
+galeria-filtros,hpa-1,2.6,HorizontalPodAutoscaler,galeria-filtros-hpa-1-padrao,SuccessfulRescale,1,New size: 2; reason: cpu resource utilization (percentage of request) above target
+galeria-filtros,hpa-1,2.6,Deployment,galeria-filtros,ScalingReplicaSet,1,Scaled up replica set galeria-filtros-678b9d6779 from 1 to 2
+galeria-filtros,hpa-1,2.61,Pod,galeria-filtros-678b9d6779-s7tx5,Pulled,1,"Container image ""victorcsa2/galeria-filtros:latest"" already present on machine and can be accessed by the pod"
+galeria-filtros,hpa-1,2.61,Pod,galeria-filtros-678b9d6779-s7tx5,Created,1,Container created
+galeria-filtros,hpa-1,2.61,Pod,galeria-filtros-678b9d6779-s7tx5,Started,1,Container started
+galeria-filtros,hpa-1,17.13,Pod,galeria-filtros-678b9d6779-s7tx5,Killing,1,Stopping container galeria-filtros
+galeria-filtros,hpa-1,17.13,ReplicaSet,galeria-filtros-678b9d6779,SuccessfulDelete,1,Deleted pod: galeria-filtros-678b9d6779-s7tx5
+galeria-filtros,hpa-1,17.13,HorizontalPodAutoscaler,galeria-filtros-hpa-1-padrao,SuccessfulRescale,1,New size: 1; reason: All metrics below target
+galeria-filtros,hpa-1,17.13,Deployment,galeria-filtros,ScalingReplicaSet,1,Scaled down replica set galeria-filtros-678b9d6779 from 2 to 1
+galeria-filtros,hpa-2,2.55,HorizontalPodAutoscaler,galeria-filtros-hpa-2-agressiva,SuccessfulRescale,1,New size: 2; reason: cpu resource utilization (percentage of request) above target
+galeria-filtros,hpa-2,2.55,Deployment,galeria-filtros,ScalingReplicaSet,1,Scaled up replica set galeria-filtros-548b465bbd from 1 to 2
+galeria-filtros,hpa-2,2.57,Pod,galeria-filtros-548b465bbd-tc6nh,Scheduled,1,Successfully assigned default/galeria-filtros-548b465bbd-tc6nh to minikube
+galeria-filtros,hpa-2,2.57,Pod,galeria-filtros-548b465bbd-tc6nh,Pulled,1,"Container image ""victorcsa2/galeria-filtros:latest"" already present on machine and can be accessed by the pod"
+galeria-filtros,hpa-2,2.57,Pod,galeria-filtros-548b465bbd-tc6nh,Created,1,Container created
+galeria-filtros,hpa-2,2.57,Pod,galeria-filtros-548b465bbd-tc6nh,Started,1,Container started
+galeria-filtros,hpa-2,2.57,ReplicaSet,galeria-filtros-548b465bbd,SuccessfulCreate,1,Created pod: galeria-filtros-548b465bbd-tc6nh
+galeria-filtros,hpa-2,13.34,Pod,galeria-filtros-548b465bbd-tc6nh,Killing,1,Stopping container galeria-filtros
+galeria-filtros,hpa-2,13.34,ReplicaSet,galeria-filtros-548b465bbd,SuccessfulDelete,1,Deleted pod: galeria-filtros-548b465bbd-tc6nh
+galeria-filtros,hpa-2,13.34,HorizontalPodAutoscaler,galeria-filtros-hpa-2-agressiva,SuccessfulRescale,1,New size: 1; reason: All metrics below target
+galeria-filtros,hpa-2,13.34,Deployment,galeria-filtros,ScalingReplicaSet,1,Scaled down replica set galeria-filtros-548b465bbd from 2 to 1
+galeria-filtros,vpa-1,3.02,VerticalPodAutoscaler,galeria-filtros-vpa-1-recreate,EvictedPod,1,VPA Updater evicted Pod galeria-filtros-7464df875f-f6wcs to apply resource recommendation.
+galeria-filtros,vpa-1,3.02,ReplicaSet,galeria-filtros-7464df875f,SuccessfulCreate,1,Created pod: galeria-filtros-7464df875f-k94kh
+galeria-filtros,vpa-1,3.02,Pod,galeria-filtros-7464df875f-k94kh,Scheduled,1,Successfully assigned default/galeria-filtros-7464df875f-k94kh to minikube
+galeria-filtros,vpa-1,3.02,Pod,galeria-filtros-7464df875f-f6wcs,EvictedByVPA,1,Pod was evicted by VPA Updater to apply resource recommendation.
+galeria-filtros,vpa-1,3.02,Pod,galeria-filtros-7464df875f-f6wcs,Killing,1,Stopping container galeria-filtros
+galeria-filtros,vpa-1,3.03,Pod,galeria-filtros-7464df875f-k94kh,Pulled,1,"Container image ""victorcsa2/galeria-filtros:latest"" already present on machine and can be accessed by the pod"
+galeria-filtros,vpa-1,3.03,Pod,galeria-filtros-7464df875f-k94kh,Started,1,Container started
+galeria-filtros,vpa-1,3.03,Pod,galeria-filtros-7464df875f-k94kh,Created,1,Container created
+galeria-filtros,vpa-1,4.02,VerticalPodAutoscaler,galeria-filtros-vpa-1-recreate,EvictedPod,1,VPA Updater evicted Pod galeria-filtros-7464df875f-k94kh to apply resource recommendation.
+galeria-filtros,vpa-1,4.02,ReplicaSet,galeria-filtros-7464df875f,SuccessfulCreate,1,Created pod: galeria-filtros-7464df875f-5kg8h
+galeria-filtros,vpa-1,4.02,Pod,galeria-filtros-7464df875f-k94kh,Killing,1,Stopping container galeria-filtros
+galeria-filtros,vpa-1,4.02,Pod,galeria-filtros-7464df875f-k94kh,EvictedByVPA,1,Pod was evicted by VPA Updater to apply resource recommendation.
+galeria-filtros,vpa-1,4.02,Pod,galeria-filtros-7464df875f-5kg8h,Scheduled,1,Successfully assigned default/galeria-filtros-7464df875f-5kg8h to minikube
+galeria-filtros,vpa-1,4.03,Pod,galeria-filtros-7464df875f-5kg8h,Pulled,1,"Container image ""victorcsa2/galeria-filtros:latest"" already present on machine and can be accessed by the pod"
+galeria-filtros,vpa-1,4.03,Pod,galeria-filtros-7464df875f-5kg8h,Created,1,Container created
+galeria-filtros,vpa-1,4.03,Pod,galeria-filtros-7464df875f-5kg8h,Started,1,Container started
+galeria-filtros,vpa-1,7.02,VerticalPodAutoscaler,galeria-filtros-vpa-1-recreate,EvictedPod,1,VPA Updater evicted Pod galeria-filtros-7464df875f-5kg8h to apply resource recommendation.
+galeria-filtros,vpa-1,7.02,Pod,galeria-filtros-7464df875f-5zvgc,FailedScheduling,1,0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+galeria-filtros,vpa-1,7.02,Pod,galeria-filtros-7464df875f-5kg8h,Killing,1,Stopping container galeria-filtros
+galeria-filtros,vpa-1,7.02,ReplicaSet,galeria-filtros-7464df875f,SuccessfulCreate,1,Created pod: galeria-filtros-7464df875f-5zvgc
+galeria-filtros,vpa-1,7.02,Pod,galeria-filtros-7464df875f-5kg8h,EvictedByVPA,1,Pod was evicted by VPA Updater to apply resource recommendation.
+galeria-filtros,vpa-1,7.03,Pod,galeria-filtros-7464df875f-5zvgc,Pulled,1,"Container image ""victorcsa2/galeria-filtros:latest"" already present on machine and can be accessed by the pod"
+galeria-filtros,vpa-1,7.03,Pod,galeria-filtros-7464df875f-5zvgc,Scheduled,1,Successfully assigned default/galeria-filtros-7464df875f-5zvgc to minikube
+galeria-filtros,vpa-1,7.05,Pod,galeria-filtros-7464df875f-5zvgc,Started,1,Container started
+galeria-filtros,vpa-1,7.05,Pod,galeria-filtros-7464df875f-5zvgc,Created,1,Container created
+galeria-filtros,vpa-1,11.02,Pod,galeria-filtros-7464df875f-5zvgc,EvictedByVPA,1,Pod was evicted by VPA Updater to apply resource recommendation.
+galeria-filtros,vpa-1,11.02,ReplicaSet,galeria-filtros-7464df875f,SuccessfulCreate,1,Created pod: galeria-filtros-7464df875f-phlgq
+galeria-filtros,vpa-1,11.02,VerticalPodAutoscaler,galeria-filtros-vpa-1-recreate,EvictedPod,1,VPA Updater evicted Pod galeria-filtros-7464df875f-5zvgc to apply resource recommendation.
+galeria-filtros,vpa-1,11.02,Pod,galeria-filtros-7464df875f-5zvgc,Killing,1,Stopping container galeria-filtros
+galeria-filtros,vpa-1,11.02,Pod,galeria-filtros-7464df875f-phlgq,FailedScheduling,1,0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+galeria-filtros,vpa-1,11.03,Pod,galeria-filtros-7464df875f-phlgq,Scheduled,1,Successfully assigned default/galeria-filtros-7464df875f-phlgq to minikube
+galeria-filtros,vpa-1,11.05,Pod,galeria-filtros-7464df875f-phlgq,Created,1,Container created
+galeria-filtros,vpa-1,11.05,Pod,galeria-filtros-7464df875f-phlgq,Started,1,Container started
+galeria-filtros,vpa-1,11.05,Pod,galeria-filtros-7464df875f-phlgq,Pulled,1,"Container image ""victorcsa2/galeria-filtros:latest"" already present on machine and can be accessed by the pod"
+galeria-filtros,vpa-2,3.53,Pod,galeria-filtros-f8f87fb79-6p9bh,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""galeria-filtros"",""resources"":{""limits"":{""cpu"":""2202m"",""memory"":""2Gi""},""requests"":{""cpu"":""1101m"",""memory"":""1536Mi""}}}],""generation"":2}"
+galeria-filtros,vpa-2,3.53,Pod,galeria-filtros-f8f87fb79-6p9bh,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""galeria-filtros"",""resources"":{""limits"":{""cpu"":""2202m"",""memory"":""2Gi""},""requests"":{""cpu"":""1101m"",""memory"":""1536Mi""}}}],""generation"":2}"
+galeria-filtros,vpa-2,5.53,Pod,galeria-filtros-f8f87fb79-6p9bh,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""galeria-filtros"",""resources"":{""limits"":{""cpu"":""2336m"",""memory"":""2317526084""},""requests"":{""cpu"":""1168m"",""memory"":""1738144563""}}}],""generation"":3}"
+galeria-filtros,vpa-2,5.53,Pod,galeria-filtros-f8f87fb79-6p9bh,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""galeria-filtros"",""resources"":{""limits"":{""cpu"":""2336m"",""memory"":""2317526084""},""requests"":{""cpu"":""1168m"",""memory"":""1738144563""}}}],""generation"":3}"
+galeria-filtros,vpa-2,6.53,Pod,galeria-filtros-f8f87fb79-6p9bh,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""galeria-filtros"",""resources"":{""limits"":{""cpu"":""2776m"",""memory"":""2448735721""},""requests"":{""cpu"":""1388m"",""memory"":""1836551791""}}}],""generation"":4}"
+galeria-filtros,vpa-2,6.53,Pod,galeria-filtros-f8f87fb79-6p9bh,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""galeria-filtros"",""resources"":{""limits"":{""cpu"":""2776m"",""memory"":""2448735721""},""requests"":{""cpu"":""1388m"",""memory"":""1836551791""}}}],""generation"":4}"
+galeria-filtros,vpa-2,7.53,Pod,galeria-filtros-f8f87fb79-6p9bh,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""galeria-filtros"",""resources"":{""limits"":{""cpu"":""3876m"",""memory"":""2586505840""},""requests"":{""cpu"":""1938m"",""memory"":""1939879381""}}}],""generation"":5}"
+galeria-filtros,vpa-2,7.53,Pod,galeria-filtros-f8f87fb79-6p9bh,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""galeria-filtros"",""resources"":{""limits"":{""cpu"":""3876m"",""memory"":""2586505840""},""requests"":{""cpu"":""1938m"",""memory"":""1939879381""}}}],""generation"":5}"
+galeria-filtros,vpa-2,9.53,Pod,galeria-filtros-f8f87fb79-6p9bh,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""galeria-filtros"",""resources"":{""limits"":{""cpu"":""4324m"",""memory"":""2586505840""},""requests"":{""cpu"":""2162m"",""memory"":""1939879381""}}}],""generation"":6}"
+galeria-filtros,vpa-2,9.53,Pod,galeria-filtros-f8f87fb79-6p9bh,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""galeria-filtros"",""resources"":{""limits"":{""cpu"":""4324m"",""memory"":""2586505840""},""requests"":{""cpu"":""2162m"",""memory"":""1939879381""}}}],""generation"":6}"
+galeria-filtros,vpa-2,11.53,Pod,galeria-filtros-f8f87fb79-6p9bh,InPlaceResizedByVPA,6,Pod was resized in place by VPA Updater.
+galeria-filtros,vpa-2,11.53,Pod,galeria-filtros-f8f87fb79-6p9bh,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""galeria-filtros"",""resources"":{""limits"":{""cpu"":""5"",""memory"":""2883056022""},""requests"":{""cpu"":""2500m"",""memory"":""2162292018""}}}],""generation"":7}"
+galeria-filtros,vpa-2,11.53,Pod,galeria-filtros-f8f87fb79-6p9bh,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""galeria-filtros"",""resources"":{""limits"":{""cpu"":""5"",""memory"":""2883056022""},""requests"":{""cpu"":""2500m"",""memory"":""2162292018""}}}],""generation"":7}"
+bolsa-ficticia,hpa-1,2.79,Pod,bolsa-ficticia-668f946669-2hhgk,Scheduled,1,Successfully assigned default/bolsa-ficticia-668f946669-2hhgk to minikube
+bolsa-ficticia,hpa-1,2.79,ReplicaSet,bolsa-ficticia-668f946669,SuccessfulCreate,1,Created pod: bolsa-ficticia-668f946669-2hhgk
+bolsa-ficticia,hpa-1,2.79,HorizontalPodAutoscaler,bolsa-ficticia-hpa-1-padrao,SuccessfulRescale,1,New size: 2; reason: cpu resource utilization (percentage of request) above target
+bolsa-ficticia,hpa-1,2.79,Deployment,bolsa-ficticia,ScalingReplicaSet,1,Scaled up replica set bolsa-ficticia-668f946669 from 1 to 2
+bolsa-ficticia,hpa-1,2.81,Pod,bolsa-ficticia-668f946669-2hhgk,Pulled,1,"Container image ""victorcsa2/bolsa-ficticia:latest"" already present on machine and can be accessed by the pod"
+bolsa-ficticia,hpa-1,2.81,Pod,bolsa-ficticia-668f946669-2hhgk,Created,1,Container created
+bolsa-ficticia,hpa-1,2.81,Pod,bolsa-ficticia-668f946669-2hhgk,Started,1,Container started
+bolsa-ficticia,hpa-1,10.96,Pod,bolsa-ficticia-668f946669-wv45r,Unhealthy,1,"Readiness probe failed: Get ""http://10.244.0.159:8324/health"": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
+bolsa-ficticia,hpa-1,16.84,Pod,bolsa-ficticia-668f946669-2hhgk,Killing,1,Stopping container bolsa-ficticia
+bolsa-ficticia,hpa-1,16.84,ReplicaSet,bolsa-ficticia-668f946669,SuccessfulDelete,1,Deleted pod: bolsa-ficticia-668f946669-2hhgk
+bolsa-ficticia,hpa-1,16.84,HorizontalPodAutoscaler,bolsa-ficticia-hpa-1-padrao,SuccessfulRescale,1,New size: 1; reason: All metrics below target
+bolsa-ficticia,hpa-1,16.84,Deployment,bolsa-ficticia,ScalingReplicaSet,1,Scaled down replica set bolsa-ficticia-668f946669 from 2 to 1
+bolsa-ficticia,hpa-2,2.54,HorizontalPodAutoscaler,bolsa-ficticia-hpa-2-agressiva,SuccessfulRescale,1,New size: 2; reason: cpu resource utilization (percentage of request) above target
+bolsa-ficticia,hpa-2,2.54,Deployment,bolsa-ficticia,ScalingReplicaSet,2,Scaled up replica set bolsa-ficticia-668f946669 from 1 to 2
+bolsa-ficticia,hpa-2,2.54,ReplicaSet,bolsa-ficticia-668f946669,SuccessfulCreate,1,Created pod: bolsa-ficticia-668f946669-jj79z
+bolsa-ficticia,hpa-2,2.54,Pod,bolsa-ficticia-668f946669-jj79z,Scheduled,1,Successfully assigned default/bolsa-ficticia-668f946669-jj79z to minikube
+bolsa-ficticia,hpa-2,2.55,Pod,bolsa-ficticia-668f946669-jj79z,Started,1,Container started
+bolsa-ficticia,hpa-2,2.55,Pod,bolsa-ficticia-668f946669-jj79z,Created,1,Container created
+bolsa-ficticia,hpa-2,2.55,Pod,bolsa-ficticia-668f946669-jj79z,Pulled,1,"Container image ""victorcsa2/bolsa-ficticia:latest"" already present on machine and can be accessed by the pod"
+bolsa-ficticia,hpa-2,3.04,ReplicaSet,bolsa-ficticia-668f946669,SuccessfulCreate,1,Created pod: bolsa-ficticia-668f946669-cs8r9
+bolsa-ficticia,hpa-2,3.04,Deployment,bolsa-ficticia,ScalingReplicaSet,1,Scaled up replica set bolsa-ficticia-668f946669 from 2 to 3
+bolsa-ficticia,hpa-2,3.04,HorizontalPodAutoscaler,bolsa-ficticia-hpa-2-agressiva,SuccessfulRescale,1,New size: 3; reason: cpu resource utilization (percentage of request) above target
+bolsa-ficticia,hpa-2,3.04,Pod,bolsa-ficticia-668f946669-cs8r9,Scheduled,1,Successfully assigned default/bolsa-ficticia-668f946669-cs8r9 to minikube
+bolsa-ficticia,hpa-2,3.05,Pod,bolsa-ficticia-668f946669-cs8r9,Created,1,Container created
+bolsa-ficticia,hpa-2,3.05,Pod,bolsa-ficticia-668f946669-cs8r9,Pulled,1,"Container image ""victorcsa2/bolsa-ficticia:latest"" already present on machine and can be accessed by the pod"
+bolsa-ficticia,hpa-2,3.05,Pod,bolsa-ficticia-668f946669-cs8r9,Started,1,Container started
+bolsa-ficticia,hpa-2,8.55,HorizontalPodAutoscaler,bolsa-ficticia-hpa-2-agressiva,SuccessfulRescale,1,New size: 4; reason: cpu resource utilization (percentage of request) above target
+bolsa-ficticia,hpa-2,8.55,Deployment,bolsa-ficticia,ScalingReplicaSet,1,Scaled up replica set bolsa-ficticia-668f946669 from 3 to 4
+bolsa-ficticia,hpa-2,8.55,ReplicaSet,bolsa-ficticia-668f946669,SuccessfulCreate,1,Created pod: bolsa-ficticia-668f946669-2lh4x
+bolsa-ficticia,hpa-2,8.57,Pod,bolsa-ficticia-668f946669-2lh4x,Scheduled,1,Successfully assigned default/bolsa-ficticia-668f946669-2lh4x to minikube
+bolsa-ficticia,hpa-2,8.57,Pod,bolsa-ficticia-668f946669-2lh4x,Created,1,Container created
+bolsa-ficticia,hpa-2,8.57,Pod,bolsa-ficticia-668f946669-2lh4x,Pulled,1,"Container image ""victorcsa2/bolsa-ficticia:latest"" already present on machine and can be accessed by the pod"
+bolsa-ficticia,hpa-2,8.59,Pod,bolsa-ficticia-668f946669-2lh4x,Started,1,Container started
+bolsa-ficticia,hpa-2,12.82,ReplicaSet,bolsa-ficticia-668f946669,SuccessfulDelete,1,Deleted pod: bolsa-ficticia-668f946669-2lh4x
+bolsa-ficticia,hpa-2,12.82,Pod,bolsa-ficticia-668f946669-2lh4x,Killing,1,Stopping container bolsa-ficticia
+bolsa-ficticia,hpa-2,12.82,HorizontalPodAutoscaler,bolsa-ficticia-hpa-2-agressiva,SuccessfulRescale,1,New size: 3; reason: All metrics below target
+bolsa-ficticia,hpa-2,12.82,Deployment,bolsa-ficticia,ScalingReplicaSet,1,Scaled down replica set bolsa-ficticia-668f946669 from 4 to 3
+bolsa-ficticia,hpa-2,13.32,ReplicaSet,bolsa-ficticia-668f946669,SuccessfulDelete,1,Deleted pod: bolsa-ficticia-668f946669-7bdps
+bolsa-ficticia,hpa-2,13.32,Pod,bolsa-ficticia-668f946669-7bdps,Killing,1,Stopping container bolsa-ficticia
+bolsa-ficticia,hpa-2,13.32,HorizontalPodAutoscaler,bolsa-ficticia-hpa-2-agressiva,SuccessfulRescale,1,New size: 2; reason: All metrics below target
+bolsa-ficticia,hpa-2,13.32,Deployment,bolsa-ficticia,ScalingReplicaSet,1,Scaled down replica set bolsa-ficticia-668f946669 from 3 to 2
+bolsa-ficticia,hpa-2,13.84,ReplicaSet,bolsa-ficticia-668f946669,SuccessfulDelete,1,Deleted pod: bolsa-ficticia-668f946669-jj79z
+bolsa-ficticia,hpa-2,13.84,Pod,bolsa-ficticia-668f946669-jj79z,Killing,1,Stopping container bolsa-ficticia
+bolsa-ficticia,hpa-2,13.84,HorizontalPodAutoscaler,bolsa-ficticia-hpa-2-agressiva,SuccessfulRescale,1,New size: 1; reason: All metrics below target
+bolsa-ficticia,hpa-2,13.84,Deployment,bolsa-ficticia,ScalingReplicaSet,2,Scaled down replica set bolsa-ficticia-668f946669 from 2 to 1
+bolsa-ficticia,vpa-1,6.3,ReplicaSet,bolsa-ficticia-668f946669,SuccessfulCreate,1,Created pod: bolsa-ficticia-668f946669-wb82c
+bolsa-ficticia,vpa-1,6.3,Pod,bolsa-ficticia-668f946669-hmhb8,EvictedByVPA,1,Pod was evicted by VPA Updater to apply resource recommendation.
+bolsa-ficticia,vpa-1,6.3,Pod,bolsa-ficticia-668f946669-hmhb8,Killing,1,Stopping container bolsa-ficticia
+bolsa-ficticia,vpa-1,6.3,Pod,bolsa-ficticia-668f946669-wb82c,Scheduled,1,Successfully assigned default/bolsa-ficticia-668f946669-wb82c to minikube
+bolsa-ficticia,vpa-1,6.3,VerticalPodAutoscaler,bolsa-ficticia-vpa-1-recreate,EvictedPod,1,VPA Updater evicted Pod bolsa-ficticia-668f946669-hmhb8 to apply resource recommendation.
+bolsa-ficticia,vpa-1,6.32,Pod,bolsa-ficticia-668f946669-wb82c,Created,1,Container created
+bolsa-ficticia,vpa-1,6.32,Pod,bolsa-ficticia-668f946669-wb82c,Pulled,1,"Container image ""victorcsa2/bolsa-ficticia:latest"" already present on machine and can be accessed by the pod"
+bolsa-ficticia,vpa-1,6.32,Pod,bolsa-ficticia-668f946669-wb82c,Started,1,Container started
+bolsa-ficticia,vpa-1,8.3,ReplicaSet,bolsa-ficticia-668f946669,SuccessfulCreate,1,Created pod: bolsa-ficticia-668f946669-d9v22
+bolsa-ficticia,vpa-1,8.3,Pod,bolsa-ficticia-668f946669-wb82c,Killing,1,Stopping container bolsa-ficticia
+bolsa-ficticia,vpa-1,8.3,Pod,bolsa-ficticia-668f946669-d9v22,Scheduled,1,Successfully assigned default/bolsa-ficticia-668f946669-d9v22 to minikube
+bolsa-ficticia,vpa-1,8.3,Pod,bolsa-ficticia-668f946669-wb82c,EvictedByVPA,1,Pod was evicted by VPA Updater to apply resource recommendation.
+bolsa-ficticia,vpa-1,8.3,VerticalPodAutoscaler,bolsa-ficticia-vpa-1-recreate,EvictedPod,1,VPA Updater evicted Pod bolsa-ficticia-668f946669-wb82c to apply resource recommendation.
+bolsa-ficticia,vpa-1,8.32,Pod,bolsa-ficticia-668f946669-d9v22,Started,1,Container started
+bolsa-ficticia,vpa-1,8.32,Pod,bolsa-ficticia-668f946669-d9v22,Created,1,Container created
+bolsa-ficticia,vpa-1,8.32,Pod,bolsa-ficticia-668f946669-d9v22,Pulled,1,"Container image ""victorcsa2/bolsa-ficticia:latest"" already present on machine and can be accessed by the pod"
+bolsa-ficticia,vpa-1,8.33,Pod,bolsa-ficticia-668f946669-wb82c,Unhealthy,1,"Readiness probe failed: Get ""http://10.244.0.175:8324/health"": dial tcp 10.244.0.175:8324: connect: connection refused"
+bolsa-ficticia,vpa-2,6.09,Pod,bolsa-ficticia-668f946669-p98vk,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""bolsa-ficticia"",""resources"":{""limits"":{""cpu"":""2348m"",""memory"":""1Gi""},""requests"":{""cpu"":""587m"",""memory"":""512Mi""}}}],""generation"":2}"
+bolsa-ficticia,vpa-2,6.09,Pod,bolsa-ficticia-668f946669-p98vk,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""bolsa-ficticia"",""resources"":{""limits"":{""cpu"":""2348m"",""memory"":""1Gi""},""requests"":{""cpu"":""587m"",""memory"":""512Mi""}}}],""generation"":2}"
+bolsa-ficticia,vpa-2,7.09,Pod,bolsa-ficticia-668f946669-p98vk,InPlaceResizedByVPA,2,Pod was resized in place by VPA Updater.
+bolsa-ficticia,vpa-2,7.09,Pod,bolsa-ficticia-668f946669-p98vk,ResizeStarted,1,"Pod resize started: {""containers"":[{""name"":""bolsa-ficticia"",""resources"":{""limits"":{""cpu"":""2864m"",""memory"":""1Gi""},""requests"":{""cpu"":""716m"",""memory"":""512Mi""}}}],""generation"":3}"
+bolsa-ficticia,vpa-2,7.09,Pod,bolsa-ficticia-668f946669-p98vk,ResizeCompleted,1,"Pod resize completed: {""containers"":[{""name"":""bolsa-ficticia"",""resources"":{""limits"":{""cpu"":""2864m"",""memory"":""1Gi""},""requests"":{""cpu"":""716m"",""memory"":""512Mi""}}}],""generation"":3}"

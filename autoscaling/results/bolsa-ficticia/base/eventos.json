@@ -1,0 +1,3120 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:33Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-5x9wc",
+                "namespace": "default",
+                "resourceVersion": "961441",
+                "uid": "6da83a94-3a51-4c44-a430-fdfd79de22e5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:33Z",
+            "message": "Successfully assigned default/bolsa-ficticia-668f946669-5x9wc to minikube",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:33Z",
+                "name": "bolsa-ficticia-668f946669-5x9wc.18ef2db0d2ba0c7d",
+                "namespace": "default",
+                "resourceVersion": "961447",
+                "uid": "f0a07bba-4a84-4ae3-b0ac-aa963b75eb98"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:34Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-5x9wc",
+                "namespace": "default",
+                "resourceVersion": "961444",
+                "uid": "6da83a94-3a51-4c44-a430-fdfd79de22e5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:34Z",
+            "message": "Container image \"victorcsa2/bolsa-ficticia:latest\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:34Z",
+                "name": "bolsa-ficticia-668f946669-5x9wc.18ef2db0fbd52311",
+                "namespace": "default",
+                "resourceVersion": "961452",
+                "uid": "d4ec43b7-f876-4cd2-8362-e79520b86b41"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:34Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-5x9wc",
+                "namespace": "default",
+                "resourceVersion": "961444",
+                "uid": "6da83a94-3a51-4c44-a430-fdfd79de22e5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:34Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:34Z",
+                "name": "bolsa-ficticia-668f946669-5x9wc.18ef2db0ffdf775a",
+                "namespace": "default",
+                "resourceVersion": "961454",
+                "uid": "8bbbaa27-e2c6-4292-92c9-2271215feefd"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:34Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-5x9wc",
+                "namespace": "default",
+                "resourceVersion": "961444",
+                "uid": "6da83a94-3a51-4c44-a430-fdfd79de22e5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:34Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:34Z",
+                "name": "bolsa-ficticia-668f946669-5x9wc.18ef2db1068b307a",
+                "namespace": "default",
+                "resourceVersion": "961455",
+                "uid": "6011c536-956c-468c-8878-7b6d6dedbb8b"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:15Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-5x9wc",
+                "namespace": "default",
+                "resourceVersion": "961444",
+                "uid": "6da83a94-3a51-4c44-a430-fdfd79de22e5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:15Z",
+            "message": "Stopping container bolsa-ficticia",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:15Z",
+                "name": "bolsa-ficticia-668f946669-5x9wc.18ef2dc898220fe3",
+                "namespace": "default",
+                "resourceVersion": "961696",
+                "uid": "1256440b-4671-4fca-95d6-55117ef3b177"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-88h29",
+                "namespace": "default",
+                "resourceVersion": "960132",
+                "uid": "5f058b9b-747f-412d-b952-8ed5946b7f56"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:47Z",
+            "message": "Successfully assigned default/bolsa-ficticia-668f946669-88h29 to minikube",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:47Z",
+                "name": "bolsa-ficticia-668f946669-88h29.18ef2c9ca52a6252",
+                "namespace": "default",
+                "resourceVersion": "960138",
+                "uid": "0f671539-5764-4208-8e20-f7363b8205e4"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:48Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-88h29",
+                "namespace": "default",
+                "resourceVersion": "960135",
+                "uid": "5f058b9b-747f-412d-b952-8ed5946b7f56"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:48Z",
+            "message": "Container image \"victorcsa2/bolsa-ficticia:latest\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:48Z",
+                "name": "bolsa-ficticia-668f946669-88h29.18ef2c9ccd5cbfb8",
+                "namespace": "default",
+                "resourceVersion": "960142",
+                "uid": "81dafcf9-2ef6-4923-a1a3-3dde7361e9a2"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:48Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-88h29",
+                "namespace": "default",
+                "resourceVersion": "960135",
+                "uid": "5f058b9b-747f-412d-b952-8ed5946b7f56"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:48Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:48Z",
+                "name": "bolsa-ficticia-668f946669-88h29.18ef2c9cd2deb537",
+                "namespace": "default",
+                "resourceVersion": "960144",
+                "uid": "8797c5db-62cb-417f-b63e-e75f3d60aed3"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:48Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-88h29",
+                "namespace": "default",
+                "resourceVersion": "960135",
+                "uid": "5f058b9b-747f-412d-b952-8ed5946b7f56"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:48Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:48Z",
+                "name": "bolsa-ficticia-668f946669-88h29.18ef2c9cdb1134ce",
+                "namespace": "default",
+                "resourceVersion": "960145",
+                "uid": "9a546b9f-2b3e-4ca5-940f-fbdc22ebcd83"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:31:45Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-88h29",
+                "namespace": "default",
+                "resourceVersion": "960135",
+                "uid": "5f058b9b-747f-412d-b952-8ed5946b7f56"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:31:45Z",
+            "message": "Pod resize started: {\"containers\":[{\"name\":\"bolsa-ficticia\",\"resources\":{\"limits\":{\"cpu\":\"2864m\",\"memory\":\"1Gi\"},\"requests\":{\"cpu\":\"716m\",\"memory\":\"512Mi\"}}}],\"generation\":2}",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:31:45Z",
+                "name": "bolsa-ficticia-668f946669-88h29.18ef2d0bec7df603",
+                "namespace": "default",
+                "resourceVersion": "960686",
+                "uid": "a8cf0583-8951-4cb5-87eb-31abf2916f4d"
+            },
+            "reason": "ResizeStarted",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:31:45Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-88h29",
+                "namespace": "default",
+                "resourceVersion": "960163",
+                "uid": "5f058b9b-747f-412d-b952-8ed5946b7f56"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:31:45Z",
+            "message": "Pod was resized in place by VPA Updater.",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:31:45Z",
+                "name": "bolsa-ficticia-668f946669-88h29.18ef2d0bee194f25",
+                "namespace": "default",
+                "resourceVersion": "960687",
+                "uid": "d1069745-d4d8-4ccf-b600-6e243d3f3e67"
+            },
+            "reason": "InPlaceResizedByVPA",
+            "reportingComponent": "vpa-updater",
+            "reportingInstance": "",
+            "source": {
+                "component": "vpa-updater"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:31:45Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-88h29",
+                "namespace": "default",
+                "resourceVersion": "960135",
+                "uid": "5f058b9b-747f-412d-b952-8ed5946b7f56"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:31:45Z",
+            "message": "Pod resize completed: {\"containers\":[{\"name\":\"bolsa-ficticia\",\"resources\":{\"limits\":{\"cpu\":\"2864m\",\"memory\":\"1Gi\"},\"requests\":{\"cpu\":\"716m\",\"memory\":\"512Mi\"}}}],\"generation\":2}",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:31:45Z",
+                "name": "bolsa-ficticia-668f946669-88h29.18ef2d0bf426dab4",
+                "namespace": "default",
+                "resourceVersion": "960689",
+                "uid": "1097338e-737a-4c0a-ac4d-35a840a0b3fa"
+            },
+            "reason": "ResizeCompleted",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:29Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-88h29",
+                "namespace": "default",
+                "resourceVersion": "960135",
+                "uid": "5f058b9b-747f-412d-b952-8ed5946b7f56"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:29Z",
+            "message": "Stopping container bolsa-ficticia",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:29Z",
+                "name": "bolsa-ficticia-668f946669-88h29.18ef2dafeae2552f",
+                "namespace": "default",
+                "resourceVersion": "961419",
+                "uid": "30509c62-06d2-4741-a84e-cb21293a886b"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:09Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-ctg5s",
+                "namespace": "default",
+                "resourceVersion": "959925",
+                "uid": "9364b26a-097c-4e01-944b-a9d57870cf12"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:09Z",
+            "message": "Successfully assigned default/bolsa-ficticia-668f946669-ctg5s to minikube",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:09Z",
+                "name": "bolsa-ficticia-668f946669-ctg5s.18ef2c93b2f5fc0d",
+                "namespace": "default",
+                "resourceVersion": "959931",
+                "uid": "211f9965-5cb4-436f-b374-78cd67296b8d"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:09Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-ctg5s",
+                "namespace": "default",
+                "resourceVersion": "959930",
+                "uid": "9364b26a-097c-4e01-944b-a9d57870cf12"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:09Z",
+            "message": "Container image \"victorcsa2/bolsa-ficticia:latest\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:09Z",
+                "name": "bolsa-ficticia-668f946669-ctg5s.18ef2c93d9d65e30",
+                "namespace": "default",
+                "resourceVersion": "959935",
+                "uid": "c6e2d6d7-3b20-44cc-bd3e-0ced1e69d5e3"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:09Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-ctg5s",
+                "namespace": "default",
+                "resourceVersion": "959930",
+                "uid": "9364b26a-097c-4e01-944b-a9d57870cf12"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:09Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:09Z",
+                "name": "bolsa-ficticia-668f946669-ctg5s.18ef2c93df200c3b",
+                "namespace": "default",
+                "resourceVersion": "959937",
+                "uid": "7c96d16e-3d03-4613-8e3f-48e111513133"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:10Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-ctg5s",
+                "namespace": "default",
+                "resourceVersion": "959930",
+                "uid": "9364b26a-097c-4e01-944b-a9d57870cf12"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:10Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:10Z",
+                "name": "bolsa-ficticia-668f946669-ctg5s.18ef2c93e68e86b9",
+                "namespace": "default",
+                "resourceVersion": "959938",
+                "uid": "18e63827-2c92-49f8-bdc9-df2d0b47599d"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:44Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-ctg5s",
+                "namespace": "default",
+                "resourceVersion": "959930",
+                "uid": "9364b26a-097c-4e01-944b-a9d57870cf12"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:44Z",
+            "message": "Stopping container bolsa-ficticia",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:44Z",
+                "name": "bolsa-ficticia-668f946669-ctg5s.18ef2c9bd0accec0",
+                "namespace": "default",
+                "resourceVersion": "960112",
+                "uid": "8d182e50-fbac-4c18-98bf-07e76a4a4314"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:13:45Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-d9v22",
+                "namespace": "default",
+                "resourceVersion": "959297",
+                "uid": "7c807d77-6dbb-437a-8908-18953727bfb6"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:13:45Z",
+            "message": "Successfully assigned default/bolsa-ficticia-668f946669-d9v22 to minikube",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:13:45Z",
+                "name": "bolsa-ficticia-668f946669-d9v22.18ef2c107d3385b6",
+                "namespace": "default",
+                "resourceVersion": "959301",
+                "uid": "fd10efe5-e7e0-4880-9511-c1f92f46b475"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:13:46Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-d9v22",
+                "namespace": "default",
+                "resourceVersion": "959299",
+                "uid": "7c807d77-6dbb-437a-8908-18953727bfb6"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:13:46Z",
+            "message": "Container image \"victorcsa2/bolsa-ficticia:latest\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:13:46Z",
+                "name": "bolsa-ficticia-668f946669-d9v22.18ef2c10a5b801f8",
+                "namespace": "default",
+                "resourceVersion": "959307",
+                "uid": "d5c9da39-310e-4203-a06d-d7378e983a16"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:13:46Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-d9v22",
+                "namespace": "default",
+                "resourceVersion": "959299",
+                "uid": "7c807d77-6dbb-437a-8908-18953727bfb6"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:13:46Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:13:46Z",
+                "name": "bolsa-ficticia-668f946669-d9v22.18ef2c10aa908293",
+                "namespace": "default",
+                "resourceVersion": "959309",
+                "uid": "3fa4c50b-1f89-4bdf-b12b-2da63a57968f"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:13:46Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-d9v22",
+                "namespace": "default",
+                "resourceVersion": "959299",
+                "uid": "7c807d77-6dbb-437a-8908-18953727bfb6"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:13:46Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:13:46Z",
+                "name": "bolsa-ficticia-668f946669-d9v22.18ef2c10b151d983",
+                "namespace": "default",
+                "resourceVersion": "959310",
+                "uid": "f7e21a94-0f8e-4fc2-a564-3d48e6768753"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:05Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-d9v22",
+                "namespace": "default",
+                "resourceVersion": "959299",
+                "uid": "7c807d77-6dbb-437a-8908-18953727bfb6"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:05Z",
+            "message": "Stopping container bolsa-ficticia",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:05Z",
+                "name": "bolsa-ficticia-668f946669-d9v22.18ef2c92d931c958",
+                "namespace": "default",
+                "resourceVersion": "959903",
+                "uid": "8dce08b3-f9b4-4697-81f1-95e124e0772f"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:11:45Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-hmhb8",
+                "namespace": "default",
+                "resourceVersion": "958617",
+                "uid": "6d627297-9d10-43fb-b2b5-5e66eb199ad8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:11:45Z",
+            "message": "Pod was evicted by VPA Updater to apply resource recommendation.",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:11:45Z",
+                "name": "bolsa-ficticia-668f946669-hmhb8.18ef2bf485d10be5",
+                "namespace": "default",
+                "resourceVersion": "959134",
+                "uid": "e4ec0f14-4040-46bd-9403-541534f2e7a7"
+            },
+            "reason": "EvictedByVPA",
+            "reportingComponent": "vpa-updater",
+            "reportingInstance": "",
+            "source": {
+                "component": "vpa-updater"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:11:45Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-hmhb8",
+                "namespace": "default",
+                "resourceVersion": "958587",
+                "uid": "6d627297-9d10-43fb-b2b5-5e66eb199ad8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:11:45Z",
+            "message": "Stopping container bolsa-ficticia",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:11:45Z",
+                "name": "bolsa-ficticia-668f946669-hmhb8.18ef2bf48660b04d",
+                "namespace": "default",
+                "resourceVersion": "959133",
+                "uid": "a13bbdb9-6aa2-4983-8bb4-5b671015514d"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:19Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-m6gpj",
+                "namespace": "default",
+                "resourceVersion": "961716",
+                "uid": "bcd05d37-b8c6-4286-ae68-36f2f6a2e71a"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:19Z",
+            "message": "Successfully assigned default/bolsa-ficticia-668f946669-m6gpj to minikube",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:19Z",
+                "name": "bolsa-ficticia-668f946669-m6gpj.18ef2dc96c3f5a00",
+                "namespace": "default",
+                "resourceVersion": "961723",
+                "uid": "8472eea3-057e-4597-bc56-34ae4730bfd5"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:20Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-m6gpj",
+                "namespace": "default",
+                "resourceVersion": "961720",
+                "uid": "bcd05d37-b8c6-4286-ae68-36f2f6a2e71a"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:20Z",
+            "message": "Container image \"victorcsa2/bolsa-ficticia:latest\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:20Z",
+                "name": "bolsa-ficticia-668f946669-m6gpj.18ef2dc9943e1f37",
+                "namespace": "default",
+                "resourceVersion": "961726",
+                "uid": "ff0cb8d2-fecd-40b6-a363-fd359ebf2b73"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:20Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-m6gpj",
+                "namespace": "default",
+                "resourceVersion": "961720",
+                "uid": "bcd05d37-b8c6-4286-ae68-36f2f6a2e71a"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:20Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:20Z",
+                "name": "bolsa-ficticia-668f946669-m6gpj.18ef2dc998585b4c",
+                "namespace": "default",
+                "resourceVersion": "961728",
+                "uid": "4576e0c0-d2d7-41b3-b40b-ba7552c02f2a"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:20Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-m6gpj",
+                "namespace": "default",
+                "resourceVersion": "961720",
+                "uid": "bcd05d37-b8c6-4286-ae68-36f2f6a2e71a"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:20Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:20Z",
+                "name": "bolsa-ficticia-668f946669-m6gpj.18ef2dc99eb25cac",
+                "namespace": "default",
+                "resourceVersion": "961729",
+                "uid": "0ae711e6-ca60-4985-8f7d-9211602d653b"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:11:45Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-wb82c",
+                "namespace": "default",
+                "resourceVersion": "959139",
+                "uid": "758485f5-671f-4820-81ad-1f3bc01ff37b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:11:45Z",
+            "message": "Successfully assigned default/bolsa-ficticia-668f946669-wb82c to minikube",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:11:45Z",
+                "name": "bolsa-ficticia-668f946669-wb82c.18ef2bf48c1ebd9b",
+                "namespace": "default",
+                "resourceVersion": "959143",
+                "uid": "65120cf5-41dd-4f5a-a6c6-7113a3992545"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:11:46Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-wb82c",
+                "namespace": "default",
+                "resourceVersion": "959140",
+                "uid": "758485f5-671f-4820-81ad-1f3bc01ff37b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:11:46Z",
+            "message": "Container image \"victorcsa2/bolsa-ficticia:latest\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:11:46Z",
+                "name": "bolsa-ficticia-668f946669-wb82c.18ef2bf4b48f68a1",
+                "namespace": "default",
+                "resourceVersion": "959149",
+                "uid": "275fd720-48a5-4344-8f86-6719b409a764"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:11:46Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-wb82c",
+                "namespace": "default",
+                "resourceVersion": "959140",
+                "uid": "758485f5-671f-4820-81ad-1f3bc01ff37b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:11:46Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:11:46Z",
+                "name": "bolsa-ficticia-668f946669-wb82c.18ef2bf4b8c6449c",
+                "namespace": "default",
+                "resourceVersion": "959151",
+                "uid": "16b69b9f-b3b0-461e-b3d2-8f673bc00cca"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:11:46Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-wb82c",
+                "namespace": "default",
+                "resourceVersion": "959140",
+                "uid": "758485f5-671f-4820-81ad-1f3bc01ff37b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:11:46Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:11:46Z",
+                "name": "bolsa-ficticia-668f946669-wb82c.18ef2bf4bffc3648",
+                "namespace": "default",
+                "resourceVersion": "959152",
+                "uid": "9714a836-f92a-4272-8644-88ab89f455e9"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:13:45Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-wb82c",
+                "namespace": "default",
+                "resourceVersion": "959177",
+                "uid": "758485f5-671f-4820-81ad-1f3bc01ff37b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:13:45Z",
+            "message": "Pod was evicted by VPA Updater to apply resource recommendation.",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:13:45Z",
+                "name": "bolsa-ficticia-668f946669-wb82c.18ef2c1076920958",
+                "namespace": "default",
+                "resourceVersion": "959293",
+                "uid": "83468f86-6ee1-484e-826d-d5b4d9b7836c"
+            },
+            "reason": "EvictedByVPA",
+            "reportingComponent": "vpa-updater",
+            "reportingInstance": "",
+            "source": {
+                "component": "vpa-updater"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:13:45Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-wb82c",
+                "namespace": "default",
+                "resourceVersion": "959140",
+                "uid": "758485f5-671f-4820-81ad-1f3bc01ff37b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:13:45Z",
+            "message": "Stopping container bolsa-ficticia",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:13:45Z",
+                "name": "bolsa-ficticia-668f946669-wb82c.18ef2c1076f4e924",
+                "namespace": "default",
+                "resourceVersion": "959294",
+                "uid": "bb2508de-9d2a-41e4-89a8-0afffbfaaf37"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:13:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{bolsa-ficticia}",
+                "kind": "Pod",
+                "name": "bolsa-ficticia-668f946669-wb82c",
+                "namespace": "default",
+                "resourceVersion": "959140",
+                "uid": "758485f5-671f-4820-81ad-1f3bc01ff37b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:13:47Z",
+            "message": "Readiness probe failed: Get \"http://10.244.0.175:8324/health\": dial tcp 10.244.0.175:8324: connect: connection refused",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:13:47Z",
+                "name": "bolsa-ficticia-668f946669-wb82c.18ef2c10dd331bbc",
+                "namespace": "default",
+                "resourceVersion": "959315",
+                "uid": "65d5ebf4-aabc-4387-bc70-72e2bd3de799"
+            },
+            "reason": "Unhealthy",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:11:45Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "bolsa-ficticia-668f946669",
+                "namespace": "default",
+                "resourceVersion": "958615",
+                "uid": "1c6e932d-d25d-41ad-8ee1-b0095c0333a8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:11:45Z",
+            "message": "Created pod: bolsa-ficticia-668f946669-wb82c",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:11:45Z",
+                "name": "bolsa-ficticia-668f946669.18ef2bf48b1913fe",
+                "namespace": "default",
+                "resourceVersion": "959141",
+                "uid": "288643ba-eaca-4125-a958-73c8ba833ade"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:13:45Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "bolsa-ficticia-668f946669",
+                "namespace": "default",
+                "resourceVersion": "959175",
+                "uid": "1c6e932d-d25d-41ad-8ee1-b0095c0333a8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:13:45Z",
+            "message": "Created pod: bolsa-ficticia-668f946669-d9v22",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:13:45Z",
+                "name": "bolsa-ficticia-668f946669.18ef2c107b85e5c3",
+                "namespace": "default",
+                "resourceVersion": "959298",
+                "uid": "5389fb49-ffbf-4528-9918-0e1888f29ac6"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:05Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "bolsa-ficticia-668f946669",
+                "namespace": "default",
+                "resourceVersion": "959898",
+                "uid": "1c6e932d-d25d-41ad-8ee1-b0095c0333a8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:05Z",
+            "message": "Deleted pod: bolsa-ficticia-668f946669-d9v22",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:05Z",
+                "name": "bolsa-ficticia-668f946669.18ef2c92d917bad4",
+                "namespace": "default",
+                "resourceVersion": "959904",
+                "uid": "42c9fc97-bbdf-4971-b95b-5b6c9cb5e57c"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 2,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:09Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "bolsa-ficticia-668f946669",
+                "namespace": "default",
+                "resourceVersion": "959921",
+                "uid": "1c6e932d-d25d-41ad-8ee1-b0095c0333a8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:47Z",
+            "message": "(combined from similar events): Created pod: bolsa-ficticia-668f946669-88h29",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:09Z",
+                "name": "bolsa-ficticia-668f946669.18ef2c93b143e0fd",
+                "namespace": "default",
+                "resourceVersion": "960136",
+                "uid": "29e0a554-8be7-4c24-9876-ba9e45b161ac"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:44Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "bolsa-ficticia-668f946669",
+                "namespace": "default",
+                "resourceVersion": "960104",
+                "uid": "1c6e932d-d25d-41ad-8ee1-b0095c0333a8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:44Z",
+            "message": "Deleted pod: bolsa-ficticia-668f946669-ctg5s",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:44Z",
+                "name": "bolsa-ficticia-668f946669.18ef2c9bd093d5f7",
+                "namespace": "default",
+                "resourceVersion": "960111",
+                "uid": "3a268de4-660d-454e-98bb-886c672d0a80"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:29Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "bolsa-ficticia-668f946669",
+                "namespace": "default",
+                "resourceVersion": "961414",
+                "uid": "1c6e932d-d25d-41ad-8ee1-b0095c0333a8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:29Z",
+            "message": "Deleted pod: bolsa-ficticia-668f946669-88h29",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:29Z",
+                "name": "bolsa-ficticia-668f946669.18ef2dafea9aa391",
+                "namespace": "default",
+                "resourceVersion": "961420",
+                "uid": "3b8327db-abbb-45cd-9c5d-3729e4366a0d"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:33Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "bolsa-ficticia-668f946669",
+                "namespace": "default",
+                "resourceVersion": "961438",
+                "uid": "1c6e932d-d25d-41ad-8ee1-b0095c0333a8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:33Z",
+            "message": "Created pod: bolsa-ficticia-668f946669-5x9wc",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:33Z",
+                "name": "bolsa-ficticia-668f946669.18ef2db0d1181a44",
+                "namespace": "default",
+                "resourceVersion": "961442",
+                "uid": "73dce05b-5362-45ef-9323-1e04b1f2319d"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:15Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "bolsa-ficticia-668f946669",
+                "namespace": "default",
+                "resourceVersion": "961690",
+                "uid": "1c6e932d-d25d-41ad-8ee1-b0095c0333a8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:15Z",
+            "message": "Deleted pod: bolsa-ficticia-668f946669-5x9wc",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:15Z",
+                "name": "bolsa-ficticia-668f946669.18ef2dc897ff50c8",
+                "namespace": "default",
+                "resourceVersion": "961697",
+                "uid": "08d1a28d-3852-4898-80fc-b8fbc35e65f2"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:19Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "bolsa-ficticia-668f946669",
+                "namespace": "default",
+                "resourceVersion": "961713",
+                "uid": "1c6e932d-d25d-41ad-8ee1-b0095c0333a8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:19Z",
+            "message": "Created pod: bolsa-ficticia-668f946669-m6gpj",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:19Z",
+                "name": "bolsa-ficticia-668f946669.18ef2dc969d8fc08",
+                "namespace": "default",
+                "resourceVersion": "961717",
+                "uid": "1529e5f4-d122-4277-b9eb-91573ee5445b"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:11:45Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling.k8s.io/v1",
+                "kind": "VerticalPodAutoscaler",
+                "name": "bolsa-ficticia-vpa-1-recreate",
+                "namespace": "default",
+                "resourceVersion": "959095",
+                "uid": "0be6ec30-9397-4b78-a1fe-a294381853c0"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:11:45Z",
+            "message": "VPA Updater evicted Pod bolsa-ficticia-668f946669-hmhb8 to apply resource recommendation.",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:11:45Z",
+                "name": "bolsa-ficticia-vpa-1-recreate.18ef2bf485d364f6",
+                "namespace": "default",
+                "resourceVersion": "959137",
+                "uid": "794b4f08-2375-4331-8038-ca3c4b6fd167"
+            },
+            "reason": "EvictedPod",
+            "reportingComponent": "vpa-updater",
+            "reportingInstance": "",
+            "source": {
+                "component": "vpa-updater"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:13:45Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling.k8s.io/v1",
+                "kind": "VerticalPodAutoscaler",
+                "name": "bolsa-ficticia-vpa-1-recreate",
+                "namespace": "default",
+                "resourceVersion": "959252",
+                "uid": "0be6ec30-9397-4b78-a1fe-a294381853c0"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:13:45Z",
+            "message": "VPA Updater evicted Pod bolsa-ficticia-668f946669-wb82c to apply resource recommendation.",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:13:45Z",
+                "name": "bolsa-ficticia-vpa-1-recreate.18ef2c1077b349d8",
+                "namespace": "default",
+                "resourceVersion": "959296",
+                "uid": "90ff5f73-f08b-452c-8631-3042bd24c859"
+            },
+            "reason": "EvictedPod",
+            "reportingComponent": "vpa-updater",
+            "reportingInstance": "",
+            "source": {
+                "component": "vpa-updater"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 27,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-07T22:35:07Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "bolsa-ficticia",
+                "namespace": "default",
+                "resourceVersion": "932562",
+                "uid": "a3239e7b-9b7d-414c-8c08-1309362a2673"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:19Z",
+            "message": "Scaled up replica set bolsa-ficticia-668f946669 from 0 to 1",
+            "metadata": {
+                "creationTimestamp": "2026-12-07T22:35:07Z",
+                "name": "bolsa-ficticia.18ef1995dafede84",
+                "namespace": "default",
+                "resourceVersion": "961714",
+                "uid": "e8d14bc4-0840-4b48-99e0-e913ee7a9272"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 26,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-07T22:36:15Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "bolsa-ficticia",
+                "namespace": "default",
+                "resourceVersion": "932759",
+                "uid": "a3239e7b-9b7d-414c-8c08-1309362a2673"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:15Z",
+            "message": "Scaled down replica set bolsa-ficticia-668f946669 from 1 to 0",
+            "metadata": {
+                "creationTimestamp": "2026-12-07T22:36:15Z",
+                "name": "bolsa-ficticia.18ef19a585b8526d",
+                "namespace": "default",
+                "resourceVersion": "961692",
+                "uid": "c8af1cda-f039-456d-8c4a-10ba9c4e7a2b"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:48Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-bkpgs",
+                "namespace": "default",
+                "resourceVersion": "961480",
+                "uid": "2ec4e261-c54d-47be-8a86-e8bda62865a3"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:48Z",
+            "message": "Successfully assigned default/cofre-digital-86499946b5-bkpgs to minikube",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:48Z",
+                "name": "cofre-digital-86499946b5-bkpgs.18ef2db459f35220",
+                "namespace": "default",
+                "resourceVersion": "961487",
+                "uid": "17603185-ad74-4837-8059-538f78321419"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:49Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-bkpgs",
+                "namespace": "default",
+                "resourceVersion": "961484",
+                "uid": "2ec4e261-c54d-47be-8a86-e8bda62865a3"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:49Z",
+            "message": "Container image \"victorcsa2/cofre-digital:latest\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:49Z",
+                "name": "cofre-digital-86499946b5-bkpgs.18ef2db4817e73d9",
+                "namespace": "default",
+                "resourceVersion": "961496",
+                "uid": "6b7eb678-24e6-4b3b-b472-360678dd8af0"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:49Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-bkpgs",
+                "namespace": "default",
+                "resourceVersion": "961484",
+                "uid": "2ec4e261-c54d-47be-8a86-e8bda62865a3"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:49Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:49Z",
+                "name": "cofre-digital-86499946b5-bkpgs.18ef2db4868ca191",
+                "namespace": "default",
+                "resourceVersion": "961500",
+                "uid": "b0cc05dd-337f-47fd-bad7-e29c876a9d6b"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:49Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-bkpgs",
+                "namespace": "default",
+                "resourceVersion": "961484",
+                "uid": "2ec4e261-c54d-47be-8a86-e8bda62865a3"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:49Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:49Z",
+                "name": "cofre-digital-86499946b5-bkpgs.18ef2db48dca0931",
+                "namespace": "default",
+                "resourceVersion": "961502",
+                "uid": "cf2bdb1d-a40a-4019-9a0c-ede5ce0fcfa9"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:11Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-bkpgs",
+                "namespace": "default",
+                "resourceVersion": "961484",
+                "uid": "2ec4e261-c54d-47be-8a86-e8bda62865a3"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:11Z",
+            "message": "Stopping container cofre-digital",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:11Z",
+                "name": "cofre-digital-86499946b5-bkpgs.18ef2dc78e1359b6",
+                "namespace": "default",
+                "resourceVersion": "961643",
+                "uid": "3cdeb406-9244-4181-b818-c4b2b64eebb6"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:11Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-bkpgs",
+                "namespace": "default",
+                "resourceVersion": "961484",
+                "uid": "2ec4e261-c54d-47be-8a86-e8bda62865a3"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:11Z",
+            "message": "Readiness probe failed: Get \"http://10.244.0.184:8124/health\": dial tcp 10.244.0.184:8124: connect: connection refused",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:11Z",
+                "name": "cofre-digital-86499946b5-bkpgs.18ef2dc79c032b21",
+                "namespace": "default",
+                "resourceVersion": "961649",
+                "uid": "b139aaed-50d6-4bfb-93b2-2af4d86f36ea"
+            },
+            "reason": "Unhealthy",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:24Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-cqdfc",
+                "namespace": "default",
+                "resourceVersion": "959970",
+                "uid": "e3f1ff6b-49a0-418e-a32b-34033ef7bba2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:24Z",
+            "message": "Successfully assigned default/cofre-digital-86499946b5-cqdfc to minikube",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:24Z",
+                "name": "cofre-digital-86499946b5-cqdfc.18ef2c974dd8a28b",
+                "namespace": "default",
+                "resourceVersion": "959978",
+                "uid": "3e37ed5c-3cc0-42a4-bd6f-d9cd665a1f44"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-cqdfc",
+                "namespace": "default",
+                "resourceVersion": "959975",
+                "uid": "e3f1ff6b-49a0-418e-a32b-34033ef7bba2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:25Z",
+            "message": "Container image \"victorcsa2/cofre-digital:latest\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:25Z",
+                "name": "cofre-digital-86499946b5-cqdfc.18ef2c97776c357d",
+                "namespace": "default",
+                "resourceVersion": "959984",
+                "uid": "faf96bcc-1c61-4c6a-8254-6432f6345c7c"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-cqdfc",
+                "namespace": "default",
+                "resourceVersion": "959975",
+                "uid": "e3f1ff6b-49a0-418e-a32b-34033ef7bba2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:25Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:25Z",
+                "name": "cofre-digital-86499946b5-cqdfc.18ef2c977d609d36",
+                "namespace": "default",
+                "resourceVersion": "959988",
+                "uid": "8d5a0fff-d834-4049-b756-4268f8f72366"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-cqdfc",
+                "namespace": "default",
+                "resourceVersion": "959975",
+                "uid": "e3f1ff6b-49a0-418e-a32b-34033ef7bba2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:25Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:25Z",
+                "name": "cofre-digital-86499946b5-cqdfc.18ef2c9784d4b349",
+                "namespace": "default",
+                "resourceVersion": "959991",
+                "uid": "85c6cf65-e698-4de9-9107-5560072266da"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:39Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-cqdfc",
+                "namespace": "default",
+                "resourceVersion": "959975",
+                "uid": "e3f1ff6b-49a0-418e-a32b-34033ef7bba2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:39Z",
+            "message": "Stopping container cofre-digital",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:39Z",
+                "name": "cofre-digital-86499946b5-cqdfc.18ef2c9abff6f4db",
+                "namespace": "default",
+                "resourceVersion": "960058",
+                "uid": "16480ab2-6303-4ffc-b68f-032bdef0e909"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:49Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-dw27l",
+                "namespace": "default",
+                "resourceVersion": "961485",
+                "uid": "bd6f861e-f924-4e08-812c-bcda56e6e39f"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:49Z",
+            "message": "Successfully assigned default/cofre-digital-86499946b5-dw27l to minikube",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:49Z",
+                "name": "cofre-digital-86499946b5-dw27l.18ef2db45bc81fbf",
+                "namespace": "default",
+                "resourceVersion": "961491",
+                "uid": "b5249d0f-5f05-4e1d-a23e-0ec7952f0805"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:49Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-dw27l",
+                "namespace": "default",
+                "resourceVersion": "961489",
+                "uid": "bd6f861e-f924-4e08-812c-bcda56e6e39f"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:49Z",
+            "message": "Container image \"victorcsa2/cofre-digital:latest\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:49Z",
+                "name": "cofre-digital-86499946b5-dw27l.18ef2db4819263f0",
+                "namespace": "default",
+                "resourceVersion": "961498",
+                "uid": "4ab8f7d7-feb1-42d9-880f-793fbfd3fc61"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:49Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-dw27l",
+                "namespace": "default",
+                "resourceVersion": "961489",
+                "uid": "bd6f861e-f924-4e08-812c-bcda56e6e39f"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:49Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:49Z",
+                "name": "cofre-digital-86499946b5-dw27l.18ef2db4882a3e7e",
+                "namespace": "default",
+                "resourceVersion": "961501",
+                "uid": "352a872e-62a2-465b-8225-397f3d21a8c9"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:49Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-dw27l",
+                "namespace": "default",
+                "resourceVersion": "961489",
+                "uid": "bd6f861e-f924-4e08-812c-bcda56e6e39f"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:49Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:49Z",
+                "name": "cofre-digital-86499946b5-dw27l.18ef2db48efd2fe5",
+                "namespace": "default",
+                "resourceVersion": "961503",
+                "uid": "71e15b79-1b6c-4210-9237-a8462eb60bda"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:11Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-dw27l",
+                "namespace": "default",
+                "resourceVersion": "961489",
+                "uid": "bd6f861e-f924-4e08-812c-bcda56e6e39f"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:11Z",
+            "message": "Stopping container cofre-digital",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:11Z",
+                "name": "cofre-digital-86499946b5-dw27l.18ef2dc78cd8b456",
+                "namespace": "default",
+                "resourceVersion": "961638",
+                "uid": "e425c9ee-c516-43a3-9e60-e6edb48b4a0d"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:11Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-dw27l",
+                "namespace": "default",
+                "resourceVersion": "961489",
+                "uid": "bd6f861e-f924-4e08-812c-bcda56e6e39f"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:11Z",
+            "message": "Readiness probe failed: Get \"http://10.244.0.185:8124/health\": dial tcp 10.244.0.185:8124: connect: connection refused",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:11Z",
+                "name": "cofre-digital-86499946b5-dw27l.18ef2dc79c04349c",
+                "namespace": "default",
+                "resourceVersion": "961650",
+                "uid": "e4a2ff88-8b86-47fa-8662-6fff8473301d"
+            },
+            "reason": "Unhealthy",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:24Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-rqvg2",
+                "namespace": "default",
+                "resourceVersion": "959968",
+                "uid": "5ce8f49c-2360-4a8d-ac99-c1494670c935"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:24Z",
+            "message": "Successfully assigned default/cofre-digital-86499946b5-rqvg2 to minikube",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:24Z",
+                "name": "cofre-digital-86499946b5-rqvg2.18ef2c974c16a302",
+                "namespace": "default",
+                "resourceVersion": "959976",
+                "uid": "aac9378c-512c-45f1-8932-2ef50ff3d7b1"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-rqvg2",
+                "namespace": "default",
+                "resourceVersion": "959971",
+                "uid": "5ce8f49c-2360-4a8d-ac99-c1494670c935"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:25Z",
+            "message": "Container image \"victorcsa2/cofre-digital:latest\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:25Z",
+                "name": "cofre-digital-86499946b5-rqvg2.18ef2c9777192eb6",
+                "namespace": "default",
+                "resourceVersion": "959983",
+                "uid": "28ce1681-6046-43be-8d3a-6824a89dfd85"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-rqvg2",
+                "namespace": "default",
+                "resourceVersion": "959971",
+                "uid": "5ce8f49c-2360-4a8d-ac99-c1494670c935"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:25Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:25Z",
+                "name": "cofre-digital-86499946b5-rqvg2.18ef2c977c721fff",
+                "namespace": "default",
+                "resourceVersion": "959987",
+                "uid": "f667f62a-9b42-49d3-a5f2-6647f1771c36"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-rqvg2",
+                "namespace": "default",
+                "resourceVersion": "959971",
+                "uid": "5ce8f49c-2360-4a8d-ac99-c1494670c935"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:25Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:25Z",
+                "name": "cofre-digital-86499946b5-rqvg2.18ef2c97830b5f9b",
+                "namespace": "default",
+                "resourceVersion": "959989",
+                "uid": "b4ab9b86-ab3d-45fd-879f-591e8aaf787d"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:39Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cofre-digital}",
+                "kind": "Pod",
+                "name": "cofre-digital-86499946b5-rqvg2",
+                "namespace": "default",
+                "resourceVersion": "959971",
+                "uid": "5ce8f49c-2360-4a8d-ac99-c1494670c935"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:39Z",
+            "message": "Stopping container cofre-digital",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:39Z",
+                "name": "cofre-digital-86499946b5-rqvg2.18ef2c9abf173aa0",
+                "namespace": "default",
+                "resourceVersion": "960053",
+                "uid": "4c7f80ac-10c5-43b7-908f-407422ad530f"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:24Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "cofre-digital-86499946b5",
+                "namespace": "default",
+                "resourceVersion": "959965",
+                "uid": "69eec4cb-7374-49e6-910c-3dd9616a56fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:24Z",
+            "message": "Created pod: cofre-digital-86499946b5-rqvg2",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:24Z",
+                "name": "cofre-digital-86499946b5.18ef2c97495c2c2a",
+                "namespace": "default",
+                "resourceVersion": "959969",
+                "uid": "7b56ea48-e2cc-41ba-8bf0-58c1340e83cb"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:24Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "cofre-digital-86499946b5",
+                "namespace": "default",
+                "resourceVersion": "959965",
+                "uid": "69eec4cb-7374-49e6-910c-3dd9616a56fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:24Z",
+            "message": "Created pod: cofre-digital-86499946b5-cqdfc",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:24Z",
+                "name": "cofre-digital-86499946b5.18ef2c974b41a345",
+                "namespace": "default",
+                "resourceVersion": "959973",
+                "uid": "0dbd7334-e75f-44ad-aae9-8813cb16a1cd"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:39Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "cofre-digital-86499946b5",
+                "namespace": "default",
+                "resourceVersion": "960047",
+                "uid": "69eec4cb-7374-49e6-910c-3dd9616a56fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:39Z",
+            "message": "Deleted pod: cofre-digital-86499946b5-rqvg2",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:39Z",
+                "name": "cofre-digital-86499946b5.18ef2c9abef2427d",
+                "namespace": "default",
+                "resourceVersion": "960056",
+                "uid": "8627558a-0b86-45e9-8481-fe2e32fdea81"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:39Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "cofre-digital-86499946b5",
+                "namespace": "default",
+                "resourceVersion": "960047",
+                "uid": "69eec4cb-7374-49e6-910c-3dd9616a56fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:39Z",
+            "message": "Deleted pod: cofre-digital-86499946b5-cqdfc",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:39Z",
+                "name": "cofre-digital-86499946b5.18ef2c9abff31749",
+                "namespace": "default",
+                "resourceVersion": "960061",
+                "uid": "c1da1019-612a-40c8-815e-e23bf6b5fcf5"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:48Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "cofre-digital-86499946b5",
+                "namespace": "default",
+                "resourceVersion": "961479",
+                "uid": "69eec4cb-7374-49e6-910c-3dd9616a56fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:48Z",
+            "message": "Created pod: cofre-digital-86499946b5-bkpgs",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:48Z",
+                "name": "cofre-digital-86499946b5.18ef2db456673e3b",
+                "namespace": "default",
+                "resourceVersion": "961483",
+                "uid": "628c561c-0368-4663-8358-6594c1c78207"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:48Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "cofre-digital-86499946b5",
+                "namespace": "default",
+                "resourceVersion": "961479",
+                "uid": "69eec4cb-7374-49e6-910c-3dd9616a56fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:48Z",
+            "message": "Created pod: cofre-digital-86499946b5-dw27l",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:48Z",
+                "name": "cofre-digital-86499946b5.18ef2db459c3bbbf",
+                "namespace": "default",
+                "resourceVersion": "961486",
+                "uid": "e7fa5b76-390c-4fcb-8369-4dc35ef556a6"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:11Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "cofre-digital-86499946b5",
+                "namespace": "default",
+                "resourceVersion": "961631",
+                "uid": "69eec4cb-7374-49e6-910c-3dd9616a56fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:11Z",
+            "message": "Deleted pod: cofre-digital-86499946b5-dw27l",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:11Z",
+                "name": "cofre-digital-86499946b5.18ef2dc78c71412e",
+                "namespace": "default",
+                "resourceVersion": "961639",
+                "uid": "6e423934-c1e0-4b0b-af5a-9ef563268f1f"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:11Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "cofre-digital-86499946b5",
+                "namespace": "default",
+                "resourceVersion": "961631",
+                "uid": "69eec4cb-7374-49e6-910c-3dd9616a56fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:11Z",
+            "message": "Deleted pod: cofre-digital-86499946b5-bkpgs",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:11Z",
+                "name": "cofre-digital-86499946b5.18ef2dc78da5a49c",
+                "namespace": "default",
+                "resourceVersion": "961644",
+                "uid": "f2cd38b2-9f46-4385-b4a6-7b8c648676b1"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 17,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T00:26:48Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "cofre-digital",
+                "namespace": "default",
+                "resourceVersion": "943113",
+                "uid": "e3fa1e1d-ce84-4030-a60d-10fde9b288f5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:11Z",
+            "message": "Scaled down replica set cofre-digital-86499946b5 from 2 to 0",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T00:46:28Z",
+                "name": "cofre-digital.18ef1fadfc3f8386",
+                "namespace": "default",
+                "resourceVersion": "961637",
+                "uid": "e35d6ce2-1039-4046-9dd5-e9a9c61896b4"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 16,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T00:46:15Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "cofre-digital",
+                "namespace": "default",
+                "resourceVersion": "943036",
+                "uid": "e3fa1e1d-ce84-4030-a60d-10fde9b288f5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:48Z",
+            "message": "Scaled up replica set cofre-digital-86499946b5 from 0 to 2",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T00:46:15Z",
+                "name": "cofre-digital.18ef20bda627e629",
+                "namespace": "default",
+                "resourceVersion": "961482",
+                "uid": "1358451a-326e-4b5d-8520-78a145c7fc6d"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:26Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "galeria-filtros-f8f87fb79-d9sxx",
+                "namespace": "default",
+                "resourceVersion": "960000",
+                "uid": "89e76499-34eb-4ebc-8e60-d2f17688d95d"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:26Z",
+            "message": "Successfully assigned default/galeria-filtros-f8f87fb79-d9sxx to minikube",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:26Z",
+                "name": "galeria-filtros-f8f87fb79-d9sxx.18ef2c97ab13448b",
+                "namespace": "default",
+                "resourceVersion": "960007",
+                "uid": "dd71dbf8-b1c0-487d-8daf-89de9b8cfb1f"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:26Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{galeria-filtros}",
+                "kind": "Pod",
+                "name": "galeria-filtros-f8f87fb79-d9sxx",
+                "namespace": "default",
+                "resourceVersion": "960004",
+                "uid": "89e76499-34eb-4ebc-8e60-d2f17688d95d"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:26Z",
+            "message": "Container image \"victorcsa2/galeria-filtros:latest\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:26Z",
+                "name": "galeria-filtros-f8f87fb79-d9sxx.18ef2c97d28fa655",
+                "namespace": "default",
+                "resourceVersion": "960011",
+                "uid": "af940ffd-5c8d-4277-9866-c7a0bc1a760d"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:26Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{galeria-filtros}",
+                "kind": "Pod",
+                "name": "galeria-filtros-f8f87fb79-d9sxx",
+                "namespace": "default",
+                "resourceVersion": "960004",
+                "uid": "89e76499-34eb-4ebc-8e60-d2f17688d95d"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:26Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:26Z",
+                "name": "galeria-filtros-f8f87fb79-d9sxx.18ef2c97d66a8a12",
+                "namespace": "default",
+                "resourceVersion": "960013",
+                "uid": "a86c72d5-e824-4010-b3a9-ec82245daa01"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:27Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{galeria-filtros}",
+                "kind": "Pod",
+                "name": "galeria-filtros-f8f87fb79-d9sxx",
+                "namespace": "default",
+                "resourceVersion": "960004",
+                "uid": "89e76499-34eb-4ebc-8e60-d2f17688d95d"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:27Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:27Z",
+                "name": "galeria-filtros-f8f87fb79-d9sxx.18ef2c97debf9a9c",
+                "namespace": "default",
+                "resourceVersion": "960014",
+                "uid": "872e7a8d-a175-44d2-8088-2ab9bdc1c11e"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:42Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{galeria-filtros}",
+                "kind": "Pod",
+                "name": "galeria-filtros-f8f87fb79-d9sxx",
+                "namespace": "default",
+                "resourceVersion": "960004",
+                "uid": "89e76499-34eb-4ebc-8e60-d2f17688d95d"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:42Z",
+            "message": "Stopping container galeria-filtros",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:42Z",
+                "name": "galeria-filtros-f8f87fb79-d9sxx.18ef2c9b75b1eba4",
+                "namespace": "default",
+                "resourceVersion": "960090",
+                "uid": "ad018f66-58d0-49da-93e6-93c5bf5e041f"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:50Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "galeria-filtros-f8f87fb79-p4xm7",
+                "namespace": "default",
+                "resourceVersion": "961517",
+                "uid": "1f7b5c48-ce10-42b8-972b-53ec4ad75ae5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:50Z",
+            "message": "Successfully assigned default/galeria-filtros-f8f87fb79-p4xm7 to minikube",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:50Z",
+                "name": "galeria-filtros-f8f87fb79-p4xm7.18ef2db4ae3eb6e2",
+                "namespace": "default",
+                "resourceVersion": "961522",
+                "uid": "6ee1bfb1-c90f-4c5d-a24a-da536ac11007"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:51Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{galeria-filtros}",
+                "kind": "Pod",
+                "name": "galeria-filtros-f8f87fb79-p4xm7",
+                "namespace": "default",
+                "resourceVersion": "961521",
+                "uid": "1f7b5c48-ce10-42b8-972b-53ec4ad75ae5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:51Z",
+            "message": "Container image \"victorcsa2/galeria-filtros:latest\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:51Z",
+                "name": "galeria-filtros-f8f87fb79-p4xm7.18ef2db4d320bfe5",
+                "namespace": "default",
+                "resourceVersion": "961526",
+                "uid": "108e64af-476e-4cde-8ef8-b301c652d2c6"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:51Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{galeria-filtros}",
+                "kind": "Pod",
+                "name": "galeria-filtros-f8f87fb79-p4xm7",
+                "namespace": "default",
+                "resourceVersion": "961521",
+                "uid": "1f7b5c48-ce10-42b8-972b-53ec4ad75ae5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:51Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:51Z",
+                "name": "galeria-filtros-f8f87fb79-p4xm7.18ef2db4d90dd297",
+                "namespace": "default",
+                "resourceVersion": "961528",
+                "uid": "0d9d65f1-f10f-4049-b037-2dedcc3d6f47"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:51Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{galeria-filtros}",
+                "kind": "Pod",
+                "name": "galeria-filtros-f8f87fb79-p4xm7",
+                "namespace": "default",
+                "resourceVersion": "961521",
+                "uid": "1f7b5c48-ce10-42b8-972b-53ec4ad75ae5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:51Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:51Z",
+                "name": "galeria-filtros-f8f87fb79-p4xm7.18ef2db4e09fb186",
+                "namespace": "default",
+                "resourceVersion": "961529",
+                "uid": "7469dea8-8473-45ee-85ca-0aac3955065b"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:14Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{galeria-filtros}",
+                "kind": "Pod",
+                "name": "galeria-filtros-f8f87fb79-p4xm7",
+                "namespace": "default",
+                "resourceVersion": "961521",
+                "uid": "1f7b5c48-ce10-42b8-972b-53ec4ad75ae5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:14Z",
+            "message": "Stopping container galeria-filtros",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:14Z",
+                "name": "galeria-filtros-f8f87fb79-p4xm7.18ef2dc83e461261",
+                "namespace": "default",
+                "resourceVersion": "961676",
+                "uid": "0148dd7e-1377-4525-aabe-7017c5243fd2"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "minikube",
+            "source": {
+                "component": "kubelet",
+                "host": "minikube"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:26Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "galeria-filtros-f8f87fb79",
+                "namespace": "default",
+                "resourceVersion": "959998",
+                "uid": "1e7aed57-6f5b-4fe3-8170-e4301ff328c1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:26Z",
+            "message": "Created pod: galeria-filtros-f8f87fb79-d9sxx",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:26Z",
+                "name": "galeria-filtros-f8f87fb79.18ef2c97a9f22e06",
+                "namespace": "default",
+                "resourceVersion": "960003",
+                "uid": "bbc421aa-3902-45ae-96f0-6b7e50d797a0"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:23:42Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "galeria-filtros-f8f87fb79",
+                "namespace": "default",
+                "resourceVersion": "960082",
+                "uid": "1e7aed57-6f5b-4fe3-8170-e4301ff328c1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:23:42Z",
+            "message": "Deleted pod: galeria-filtros-f8f87fb79-d9sxx",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:23:42Z",
+                "name": "galeria-filtros-f8f87fb79.18ef2c9b74c4247f",
+                "namespace": "default",
+                "resourceVersion": "960086",
+                "uid": "69b3ea6e-bb4e-4cad-9ef9-3e332da01661"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:43:50Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "galeria-filtros-f8f87fb79",
+                "namespace": "default",
+                "resourceVersion": "961514",
+                "uid": "1e7aed57-6f5b-4fe3-8170-e4301ff328c1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:50Z",
+            "message": "Created pod: galeria-filtros-f8f87fb79-p4xm7",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:43:50Z",
+                "name": "galeria-filtros-f8f87fb79.18ef2db4ac35e369",
+                "namespace": "default",
+                "resourceVersion": "961518",
+                "uid": "9b58150d-2565-4495-81e5-c29554f7f6c7"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T04:45:14Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "galeria-filtros-f8f87fb79",
+                "namespace": "default",
+                "resourceVersion": "961670",
+                "uid": "1e7aed57-6f5b-4fe3-8170-e4301ff328c1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:14Z",
+            "message": "Deleted pod: galeria-filtros-f8f87fb79-p4xm7",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T04:45:14Z",
+                "name": "galeria-filtros-f8f87fb79.18ef2dc83e2087f9",
+                "namespace": "default",
+                "resourceVersion": "961677",
+                "uid": "3b70b39b-0943-4d99-aef5-f8acb4ebc5b1"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 11,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T01:56:56Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "galeria-filtros",
+                "namespace": "default",
+                "resourceVersion": "948429",
+                "uid": "05777410-1422-41ab-b559-cefd811736ad"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:43:50Z",
+            "message": "Scaled up replica set galeria-filtros-f8f87fb79 from 0 to 1",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T01:56:56Z",
+                "name": "galeria-filtros.18ef249929aa4a94",
+                "namespace": "default",
+                "resourceVersion": "961515",
+                "uid": "08400e7d-e78a-430d-80ce-d5d5889de144"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 11,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-08T02:02:37Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "galeria-filtros",
+                "namespace": "default",
+                "resourceVersion": "948820",
+                "uid": "05777410-1422-41ab-b559-cefd811736ad"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-08T04:45:14Z",
+            "message": "Scaled down replica set galeria-filtros-f8f87fb79 from 1 to 0",
+            "metadata": {
+                "creationTimestamp": "2026-12-08T02:02:37Z",
+                "name": "galeria-filtros.18ef24e89f3051d8",
+                "namespace": "default",
+                "resourceVersion": "961672",
+                "uid": "48dd3e83-a894-49ee-8346-3fe752e53892"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

@@ -2,6 +2,8 @@
 
 Atividade 2 da disciplina Provisionamento e Operações de Infraestrutura.
 
+> **Atividades 5.1 e 5.2 (Kubernetes):** os manifestos das três apps estão em [`k8s/`](k8s/), e o provisionamento automático com HPA e VPA (instalação, políticas, testes de carga, resultados e conclusões) está em [`autoscaling/`](autoscaling/README.md).
+
 Fizemos três aplicações backend, cada uma limitada por um recurso diferente (CPU, memória e disco). Elas rodam numa VM do VirtualBox e são testadas sob carga. Em cada experimento mudamos duas coisas: a demanda, que é quantos usuários simultâneos o k6 simula, e o provisionamento, que é quantas vCPUs e quanta RAM a VM tem.
 
 Queríamos saber em que ponto o desempenho começa a cair e se dar mais recurso para a VM resolve. A resposta muda de app para app, porque cada uma esbarra num recurso diferente.
@@ -244,6 +246,8 @@ loadtest/
   analyze.py            tabela e gráficos
 monitoring/             docker compose com Prometheus + Grafana (dashboard pronto)
 docker-compose.yml      deploy das três apps em containers (imagens em apps/*/Dockerfile)
+k8s/                    manifestos Kubernetes das três apps (atividade 5.1)
+autoscaling/            HPA e VPA: instalação, políticas, experimentos e análise (atividade 5.2)
 results/                dados brutos dos experimentos + _analysis/
 ```
 

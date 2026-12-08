@@ -1,0 +1,62 @@
+apiVersion: v1
+items:
+- apiVersion: autoscaling.k8s.io/v1
+  kind: VerticalPodAutoscaler
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"autoscaling.k8s.io/v1","kind":"VerticalPodAutoscaler","metadata":{"annotations":{},"labels":{"app":"bolsa-ficticia","politica":"vpa-1-recreate"},"name":"bolsa-ficticia-vpa-1-recreate","namespace":"default"},"spec":{"resourcePolicy":{"containerPolicies":[{"containerName":"bolsa-ficticia","controlledResources":["cpu","memory"],"controlledValues":"RequestsAndLimits","maxAllowed":{"cpu":2,"memory":"1Gi"},"minAllowed":{"cpu":"500m","memory":"512Mi"}}]},"targetRef":{"apiVersion":"apps/v1","kind":"Deployment","name":"bolsa-ficticia"},"updatePolicy":{"minReplicas":1,"updateMode":"Recreate"}}}
+    creationTimestamp: "2026-12-08T04:04:12Z"
+    generation: 1
+    labels:
+      app: bolsa-ficticia
+      politica: vpa-1-recreate
+    name: bolsa-ficticia-vpa-1-recreate
+    namespace: default
+    resourceVersion: "959534"
+    uid: 0be6ec30-9397-4b78-a1fe-a294381853c0
+  spec:
+    resourcePolicy:
+      containerPolicies:
+      - containerName: bolsa-ficticia
+        controlledResources:
+        - cpu
+        - memory
+        controlledValues: RequestsAndLimits
+        maxAllowed:
+          cpu: 2
+          memory: 1Gi
+        minAllowed:
+          cpu: 500m
+          memory: 512Mi
+    targetRef:
+      apiVersion: apps/v1
+      kind: Deployment
+      name: bolsa-ficticia
+    updatePolicy:
+      minReplicas: 1
+      updateMode: Recreate
+  status:
+    conditions:
+    - lastTransitionTime: "2026-12-08T04:05:11Z"
+      status: "True"
+      type: RecommendationProvided
+    observedGeneration: 1
+    recommendation:
+      containerRecommendations:
+      - containerName: bolsa-ficticia
+        lowerBound:
+          cpu: 500m
+          memory: 512Mi
+        target:
+          cpu: 813m
+          memory: 512Mi
+        uncappedTarget:
+          cpu: 813m
+          memory: "272061154"
+        upperBound:
+          cpu: "2"
+          memory: 1Gi
+kind: List
+metadata:
+  resourceVersion: ""

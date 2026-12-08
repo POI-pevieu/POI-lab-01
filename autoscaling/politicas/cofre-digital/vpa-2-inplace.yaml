@@ -1,0 +1,32 @@
+# cofre-digital / vpa-2-inplace: aplica a recomendação no pod em execução (resize in-place), sem reiniciar; recria só se o resize não for possível.
+# Gerado por autoscaling/politicas/gerar.py (edite lá).
+apiVersion: autoscaling.k8s.io/v1
+kind: VerticalPodAutoscaler
+metadata:
+  name: cofre-digital-vpa-2-inplace
+  labels:
+    app: cofre-digital
+    politica: vpa-2-inplace
+spec:
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: cofre-digital
+  updatePolicy:
+    updateMode: InPlaceOrRecreate
+    # O updater, por padrão (--min-replicas=2), não mexe em Deployments com menos de 2 réplicas, para
+    # não derrubar a única cópia da app. A galeria e a bolsa rodam com 1 réplica; sem isto o VPA só
+    # recomendaria e nunca aplicaria nada.
+    minReplicas: 1
+  resourcePolicy:
+    containerPolicies:
+      - containerName: cofre-digital
+        controlledResources: [cpu, memory]
+        # requests e limits mudam juntos, mantendo a proporção limit/request do manifesto base
+        controlledValues: RequestsAndLimits
+        minAllowed:
+          cpu: 500m
+          memory: 256Mi
+        maxAllowed:
+          cpu: 1400m
+          memory: 512Mi
