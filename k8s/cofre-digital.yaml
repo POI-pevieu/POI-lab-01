@@ -23,8 +23,12 @@ spec:
             - name: http
               containerPort: 8124
           env:
+            # Atividade 5.2: era 1. O cofre é Python puro e cada worker fica preso a ~1 núcleo pelo GIL,
+            # então com 1 worker o pod nunca usaria mais de 1 CPU, por mais que o VPA aumentasse o limite.
+            # Com 2 workers o pod aproveita até 2 núcleos; enquanto o limite for 1 CPU, os dois dividem
+            # essa cota (o HPA continua vendo a mesma utilização).
             - name: WORKERS
-              value: "1"
+              value: "2"
           resources:
             requests:
               cpu: "500m"

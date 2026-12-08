@@ -229,3 +229,7 @@ __MACOSX/
 
 # nível interrompido do k6 (o run_scenario.sh só renomeia quando termina)
 results/**/*.tmp
+temp
+# k6 bruto da atividade 5.2 (uma linha por métrica por requisição; os resumos k6_serie/k6_etapas ficam)
+autoscaling/results/**/k6_bruto.csv.gz
+autoscaling/results/**/*.tmp

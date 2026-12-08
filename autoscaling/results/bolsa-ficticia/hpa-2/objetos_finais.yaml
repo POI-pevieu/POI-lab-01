@@ -1,0 +1,86 @@
+apiVersion: v1
+items:
+- apiVersion: autoscaling/v2
+  kind: HorizontalPodAutoscaler
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"autoscaling/v2","kind":"HorizontalPodAutoscaler","metadata":{"annotations":{},"labels":{"app":"bolsa-ficticia","politica":"hpa-2-agressiva"},"name":"bolsa-ficticia-hpa-2-agressiva","namespace":"default"},"spec":{"behavior":{"scaleDown":{"policies":[{"periodSeconds":30,"type":"Pods","value":1}],"selectPolicy":"Max","stabilizationWindowSeconds":60},"scaleUp":{"policies":[{"periodSeconds":15,"type":"Percent","value":200},{"periodSeconds":15,"type":"Pods","value":4}],"selectPolicy":"Max","stabilizationWindowSeconds":0}},"maxReplicas":4,"metrics":[{"resource":{"name":"cpu","target":{"averageUtilization":40,"type":"Utilization"}},"type":"Resource"}],"minReplicas":1,"scaleTargetRef":{"apiVersion":"apps/v1","kind":"Deployment","name":"bolsa-ficticia"}}}
+    creationTimestamp: "2026-12-08T03:43:49Z"
+    generation: 1
+    labels:
+      app: bolsa-ficticia
+      politica: hpa-2-agressiva
+    name: bolsa-ficticia-hpa-2-agressiva
+    namespace: default
+    resourceVersion: "958330"
+    uid: 5d12780a-4744-47c7-bf76-aba630e7442b
+  spec:
+    behavior:
+      scaleDown:
+        policies:
+        - periodSeconds: 30
+          type: Pods
+          value: 1
+        selectPolicy: Max
+        stabilizationWindowSeconds: 60
+      scaleUp:
+        policies:
+        - periodSeconds: 15
+          type: Percent
+          value: 200
+        - periodSeconds: 15
+          type: Pods
+          value: 4
+        selectPolicy: Max
+        stabilizationWindowSeconds: 0
+    maxReplicas: 4
+    metrics:
+    - resource:
+        name: cpu
+        target:
+          averageUtilization: 40
+          type: Utilization
+      type: Resource
+    minReplicas: 1
+    scaleTargetRef:
+      apiVersion: apps/v1
+      kind: Deployment
+      name: bolsa-ficticia
+  status:
+    conditions:
+    - lastTransitionTime: "2026-12-08T03:43:49Z"
+      message: recommended size matches current size
+      reason: ReadyForNewScale
+      status: "True"
+      type: AbleToScale
+    - lastTransitionTime: "2026-12-08T03:44:19Z"
+      message: the HPA was able to successfully calculate a replica count from cpu
+        resource utilization (percentage of request)
+      reason: ValidMetricFound
+      status: "True"
+      type: ScalingActive
+    - lastTransitionTime: "2026-12-08T03:59:23Z"
+      message: the desired count is within the acceptable range
+      reason: DesiredWithinRange
+      status: "False"
+      type: ScalingLimited
+    - lastTransitionTime: "2026-12-08T03:48:05Z"
+      message: the HPA controller did not scale the workload to zero
+      reason: NotScaledToZero
+      status: "False"
+      type: ScaledToZero
+    currentMetrics:
+    - resource:
+        current:
+          averageUtilization: 2
+          averageValue: 10m
+        name: cpu
+      type: Resource
+    currentReplicas: 1
+    desiredReplicas: 1
+    lastScaleTime: "2026-12-08T03:59:23Z"
+    observedGeneration: 1
+kind: List
+metadata:
+  resourceVersion: ""

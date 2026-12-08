@@ -1,0 +1,62 @@
+apiVersion: v1
+items:
+- apiVersion: autoscaling.k8s.io/v1
+  kind: VerticalPodAutoscaler
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"autoscaling.k8s.io/v1","kind":"VerticalPodAutoscaler","metadata":{"annotations":{},"labels":{"app":"galeria-filtros","politica":"vpa-1-recreate"},"name":"galeria-filtros-vpa-1-recreate","namespace":"default"},"spec":{"resourcePolicy":{"containerPolicies":[{"containerName":"galeria-filtros","controlledResources":["cpu","memory"],"controlledValues":"RequestsAndLimits","maxAllowed":{"cpu":"2500m","memory":"3Gi"},"minAllowed":{"cpu":1,"memory":"1536Mi"}}]},"targetRef":{"apiVersion":"apps/v1","kind":"Deployment","name":"galeria-filtros"},"updatePolicy":{"minReplicas":1,"updateMode":"Recreate"}}}
+    creationTimestamp: "2026-12-08T01:27:30Z"
+    generation: 1
+    labels:
+      app: galeria-filtros
+      politica: vpa-1-recreate
+    name: galeria-filtros-vpa-1-recreate
+    namespace: default
+    resourceVersion: "947640"
+    uid: e33092b8-ccaa-4db0-ac6d-c639ab1beb21
+  spec:
+    resourcePolicy:
+      containerPolicies:
+      - containerName: galeria-filtros
+        controlledResources:
+        - cpu
+        - memory
+        controlledValues: RequestsAndLimits
+        maxAllowed:
+          cpu: 2500m
+          memory: 3Gi
+        minAllowed:
+          cpu: 1
+          memory: 1536Mi
+    targetRef:
+      apiVersion: apps/v1
+      kind: Deployment
+      name: galeria-filtros
+    updatePolicy:
+      minReplicas: 1
+      updateMode: Recreate
+  status:
+    conditions:
+    - lastTransitionTime: "2026-12-08T01:28:28Z"
+      status: "True"
+      type: RecommendationProvided
+    observedGeneration: 1
+    recommendation:
+      containerRecommendations:
+      - containerName: galeria-filtros
+        lowerBound:
+          cpu: "1"
+          memory: "1740945301"
+        target:
+          cpu: 2500m
+          memory: "2677845899"
+        uncappedTarget:
+          cpu: 3666m
+          memory: "2677845899"
+        upperBound:
+          cpu: 2500m
+          memory: 3Gi
+kind: List
+metadata:
+  resourceVersion: ""

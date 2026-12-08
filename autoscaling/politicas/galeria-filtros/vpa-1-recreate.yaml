@@ -1,0 +1,32 @@
+# galeria-filtros / vpa-1-recreate: aplica a recomendação recriando o pod (despejo + novo pod com os recursos novos).
+# Gerado por autoscaling/politicas/gerar.py (edite lá).
+apiVersion: autoscaling.k8s.io/v1
+kind: VerticalPodAutoscaler
+metadata:
+  name: galeria-filtros-vpa-1-recreate
+  labels:
+    app: galeria-filtros
+    politica: vpa-1-recreate
+spec:
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: galeria-filtros
+  updatePolicy:
+    updateMode: Recreate
+    # O updater, por padrão (--min-replicas=2), não mexe em Deployments com menos de 2 réplicas, para
+    # não derrubar a única cópia da app. A galeria e a bolsa rodam com 1 réplica; sem isto o VPA só
+    # recomendaria e nunca aplicaria nada.
+    minReplicas: 1
+  resourcePolicy:
+    containerPolicies:
+      - containerName: galeria-filtros
+        controlledResources: [cpu, memory]
+        # requests e limits mudam juntos, mantendo a proporção limit/request do manifesto base
+        controlledValues: RequestsAndLimits
+        minAllowed:
+          cpu: 1
+          memory: 1536Mi
+        maxAllowed:
+          cpu: 2500m
+          memory: 3Gi

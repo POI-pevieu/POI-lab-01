@@ -1,26 +1,39 @@
+# Bolsa Fictícia (limitada por disco): SQLite + livro-caixa com fsync, em um volume persistente.
+#
+# Atividade 5.2: era um StatefulSet com volumeClaimTemplates, que cria um PVC POR RÉPLICA. Com o HPA
+# escalando a bolsa, cada pod teria o próprio banco: um investidor criado num pod não existiria nos
+# outros (404), e o saldo ficaria espalhado. Agora todas as réplicas montam o MESMO PVC.
+#
+# Isso é seguro porque a app já foi feita para vários processos escreverem no mesmo arquivo (ela roda
+# com 4 workers gunicorn): toda escrita no SQLite é BEGIN IMMEDIATE (lock de escrita do próprio SQLite,
+# em modo WAL) e o livro-caixa usa flock. Pods no mesmo nó são, para o kernel, só mais processos
+# abrindo o mesmo arquivo. Funciona porque o minikube tem um nó só (ReadWriteOnce = um nó, não um pod).
+# Num cluster com vários nós seria preciso um volume ReadWriteMany ou trocar o SQLite por um servidor
+# de banco.
+#
+# O PVC mantém o nome que o StatefulSet da 5.1 criou (data-bolsa-ficticia-0): assim o Deployment monta o
+# mesmo volume, com os dados que já estavam lá, sem copiar nem apagar nada na migração. Num cluster novo,
+# este manifesto cria o PVC com esse nome.
 apiVersion: v1
-kind: Service
+kind: PersistentVolumeClaim
 metadata:
-  name: bolsa-ficticia-headless
+  name: data-bolsa-ficticia-0
   labels:
     app: bolsa-ficticia
 spec:
-  clusterIP: None
-  selector:
-    app: bolsa-ficticia
-  ports:
-    - name: http
-      port: 8324
-      targetPort: http
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi
 ---
 apiVersion: apps/v1
-kind: StatefulSet
+kind: Deployment
 metadata:
   name: bolsa-ficticia
   labels:
     app: bolsa-ficticia
 spec:
-  serviceName: bolsa-ficticia-headless
   replicas: 1
   selector:
     matchLabels:
@@ -70,15 +83,10 @@ spec:
             periodSeconds: 20
             timeoutSeconds: 5
             failureThreshold: 6
-  volumeClaimTemplates:
-    - metadata:
-        name: data
-      spec:
-        accessModes:
-          - ReadWriteOnce
-        resources:
-          requests:
-            storage: 1Gi
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: data-bolsa-ficticia-0
 ---
 apiVersion: v1
 kind: Service

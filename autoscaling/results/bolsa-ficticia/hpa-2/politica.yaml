@@ -1,0 +1,41 @@
+# bolsa-ficticia / hpa-2-agressiva: CPU a 40% do request, sobe mais rápido e devolve réplicas depois de 1 min.
+# Gerado por autoscaling/politicas/gerar.py (edite lá).
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: bolsa-ficticia-hpa-2-agressiva
+  labels:
+    app: bolsa-ficticia
+    politica: hpa-2-agressiva
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: bolsa-ficticia
+  minReplicas: 1
+  maxReplicas: 4
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 40
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 0
+      selectPolicy: Max
+      policies:
+        - type: Percent
+          value: 200
+          periodSeconds: 15
+        - type: Pods
+          value: 4
+          periodSeconds: 15
+    scaleDown:
+      stabilizationWindowSeconds: 60
+      selectPolicy: Max
+      policies:
+        - type: Pods
+          value: 1
+          periodSeconds: 30

@@ -21,6 +21,9 @@ export function handleSummary(data) {
 
 const rnd = ([a, b]) => a + Math.floor(Math.random() * (b - a + 1));
 const hex64 = (s) => typeof s === 'string' && /^[0-9a-f]{64}$/.test(s);
+// corpo JSON de uma resposta 200, ou null. Um erro do proxy/LB (502/503 em HTML) não pode lançar exceção:
+// a iteração abortaria antes do sleep e o usuário passaria a disparar requisições sem pausa.
+const corpo = (x) => { if (x.status !== 200) return null; try { return x.json(); } catch (_) { return null; } };
 
 export default function () {
   const p = Math.random() * 8; // pesos 3:3:2 (primos : assinar : matriz)
@@ -29,7 +32,7 @@ export default function () {
     const r = http.get(`${BASE}/primos/${n}`, { tags: { name: '/primos/[n]' } });
     check(r, {
       'primos 200': (x) => x.status === 200,
-      'primos body': (x) => { const b = x.json(); return b.n === n && b.maior_primo <= n && b.quantidade > 0; },
+      'primos body': (x) => { const b = corpo(x); return !!b && b.n === n && b.maior_primo <= n && b.quantidade > 0; },
     });
   } else if (p < 6) {
     const rounds = rnd(R);
@@ -37,7 +40,7 @@ export default function () {
       { headers: { 'Content-Type': 'application/json' }, tags: { name: '/assinar' } });
     check(r, {
       'assinar 200': (x) => x.status === 200,
-      'assinar body': (x) => { const b = x.json(); return b.rounds === rounds && hex64(b.assinatura); },
+      'assinar body': (x) => { const b = corpo(x); return !!b && b.rounds === rounds && hex64(b.assinatura); },
     });
   } else {
     const t = rnd(M);
@@ -45,7 +48,7 @@ export default function () {
     const r = http.get(`${BASE}/cifrar-matriz/${t}?seed=${seed}`, { tags: { name: '/cifrar-matriz/[tamanho]' } });
     check(r, {
       'matriz 200': (x) => x.status === 200,
-      'matriz body': (x) => { const b = x.json(); return b.tamanho === t && b.seed === seed && b.checksum >= b.traco; },
+      'matriz body': (x) => { const b = corpo(x); return !!b && b.tamanho === t && b.seed === seed && b.checksum >= b.traco; },
     });
   }
   sleep(W[0] + Math.random() * (W[1] - W[0]));
